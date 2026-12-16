@@ -95,12 +95,6 @@ const brandColors = {
   filterButtonHoverBg: '#E8EAED',
 };
 
-// Google Maps Embed API URL for directions from Hurstville Library to Centrelink Hurstville
-// Note: The Embed API requires an API key for production use. For local development and simple embeds, it might work without it,
-// but for deployment, you'll need to enable the Maps Embed API in your Google Cloud project and potentially add a key.
-// For this example, we'll use a basic embed URL.
-const centrelinkMapsEmbedUrl = "https://www.google.com/maps/embed/v1/directions?key=&origin=Hurstville+Library,+12-16+MacMahon+St,+Hurstville+NSW+2220,+Australia&destination=Centrelink+Hurstville,+125+Forest+Rd,+Hurstville+NSW+2220,+Australia&mode=driving&language=zh-CN";
-
 // Standard Google Maps directions URL for QR code linking
 const centrelinkMapsUrl = "https://www.google.com/maps/dir/?api=1&origin=12-16%20MacMahon%20St,%20Hurstville%20NSW%202220,%20Australia&destination=125%20Forest%20Rd,%20Hurstville%20NSW%202220,%20Australia&travelmode=driving&hl=zh-CN";
 
@@ -150,6 +144,14 @@ function MainApp() {
   const [suggestedPhrases, setSuggestedPhrases] = useState([]); // State for LLM suggested phrases
   const [isSuggesting, setIsSuggesting] = useState(false);
   const [showQrPopup, setShowQrPopup] = useState(false); // State to control QR code pop-up visibility
+
+  // Escape closes the Centrelink directions pop-up
+  useEffect(() => {
+    if (!showQrPopup) return undefined;
+    const onKeyDown = (e) => { if (e.key === 'Escape') setShowQrPopup(false); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [showQrPopup]);
   const [showLanguageChoicePopup, setShowLanguageChoicePopup] = useState(false); // New state for language choice popup
   const [showFeedbackModal, setShowFeedbackModal] = useState(false); // State for feedback modal
 
@@ -395,7 +397,7 @@ function MainApp() {
           border: none;
         }
         .button-primary-active {
-          background-color: #00A99D;
+          background-color: #007A70; /* darker teal so white text meets 4.5:1 */
           color: white;
           transform: scale(1.05);
           box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -457,7 +459,7 @@ function MainApp() {
           box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
         }
         .staff-category-button-active {
-          background-color: #4285F4;
+          background-color: #1967D2;
           color: white;
           transform: scale(1.05);
           box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -468,7 +470,7 @@ function MainApp() {
         }
         .staff-category-button-inactive:hover {
           background-color: #E8EAED;
-          color: #4285F4;
+          color: #1967D2;
           transform: translateY(-1px);
           box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
         }
@@ -570,7 +572,7 @@ function MainApp() {
             className={`button-base mt-2 ${currentMode === 'staff' ? 'button-primary-active' : 'button-primary-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Staff</span><br />
-            <span style={{ fontSize: '0.75rem', opacity: 0.8 }}>
+            <span style={{ fontSize: '0.75rem' }}>
               {(() => {
                 const staffTranslations = {
                   'zh-CN': '为员工', 'zh-HK': '為員工', 'ne-NP': 'कर्मचारीहरूको लागि', 'el-GR': 'Για το Προσωπικό', 'ar-SA': 'للموظفين', 'mk-MK': 'За персонал', 'es-ES': 'Para el Personal', 'it-IT': 'Per il Personale', 'id-ID': 'Untuk Staf'
@@ -586,7 +588,7 @@ function MainApp() {
             className={`button-base mt-2 ${currentMode === 'customer' ? 'button-accent-active' : 'button-accent-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Customers</span><br />
-            <span style={{ fontSize: '0.75rem', opacity: 0.8 }}>
+            <span style={{ fontSize: '0.75rem' }}>
               {(() => {
                 const customerTranslations = {
                   'zh-CN': '为顾客', 'zh-HK': '為顧客', 'ne-NP': 'ग्राहकहरूको लागि', 'el-GR': 'Για τους Πελάτες', 'ar-SA': 'للعملاء', 'mk-MK': 'За клиенти', 'es-ES': 'Para Clientes', 'it-IT': 'Per i Clienti', 'id-ID': 'Untuk Pelanggan'
@@ -610,7 +612,7 @@ function MainApp() {
                   onClick={() => setStaffLanguage(langName)}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ease-in-out mt-2
                     ${staffLanguage === langName
-                      ? 'bg-teal-500 text-white shadow-md'
+                      ? 'bg-teal-700 text-white shadow-md'
                       : 'bg-gray-100 text-gray-700 hover:bg-teal-100 hover:text-teal-600'
                     }`}
                 >
@@ -669,7 +671,7 @@ function MainApp() {
                   onClick={() => setCustomerLanguage(langName)}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ease-in-out mt-2
                     ${customerLanguage === langName
-                      ? 'bg-red-500 text-white shadow-md'
+                      ? 'bg-red-700 text-white shadow-md'
                       : 'bg-gray-100 text-gray-700 hover:bg-red-100 hover:text-red-600'
                     }`}
                 >
@@ -772,24 +774,19 @@ function MainApp() {
                   return (
                 <li
                   key={phrase.id}
-                  className="phrase-card cursor-pointer"
-                  onClick={() => {
-                    if (phrase.english === 'How do I get to Centrelink?' && currentMode === 'customer') {
-                      setShowQrPopup(true);
-                    }
-                  }}
+                  className="phrase-card"
                 >
                   <div className="flex-1 text-left mb-4">
                     {currentMode === 'staff' ? (
                       <>
                         <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>{phrase.english}</p>
-                        <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }}>
+                        <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }} lang={phrase.translations?.[LANGUAGE_CODES[staffLanguage].code] ? LANGUAGE_CODES[staffLanguage].code : 'en'}>
                           {phrase.translations?.[LANGUAGE_CODES[staffLanguage].code] || phrase.english}
                         </p>
                       </>
                     ) : (
                       <>
-                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>
+                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }} lang={phrase.translations?.[LANGUAGE_CODES[customerLanguage].code] ? LANGUAGE_CODES[customerLanguage].code : 'en'}>
                           {phrase.translations?.[LANGUAGE_CODES[customerLanguage].code] || phrase.english}
                         </p>
                         <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }}>
@@ -797,9 +794,15 @@ function MainApp() {
                           {phrase.english === 'How do I get to Centrelink?' && (
                             <>
                               <br />
-                              <span className="text-sm ml-0 italic" style={{color: brandColors.mediumGrey}}>
-                                {QR_PROMPT_TRANSLATIONS[LANGUAGE_CODES[customerLanguage].code] || 'Click on me for a map'}
-                              </span>
+                              <button
+                                type="button"
+                                className="text-sm ml-0 italic underline"
+                                style={{color: brandColors.darkTeal}}
+                                lang={QR_PROMPT_TRANSLATIONS[LANGUAGE_CODES[customerLanguage].code] ? LANGUAGE_CODES[customerLanguage].code : 'en'}
+                                onClick={() => setShowQrPopup(true)}
+                              >
+                                {QR_PROMPT_TRANSLATIONS[LANGUAGE_CODES[customerLanguage].code] || 'Show me a map'}
+                              </button>
                             </>
                           )}
                         </p>
@@ -813,8 +816,9 @@ function MainApp() {
                       playClip(clipUrl);
                     }}
                     className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
-                    style={{ backgroundColor: currentMode === 'staff' ? brandColors.primaryTeal : brandColors.accentRed, color: 'white', focusRingColor: brandColors.primaryTeal }}
+                    style={{ backgroundColor: currentMode === 'staff' ? brandColors.darkTeal : brandColors.accentRed, color: 'white' }}
                     title="Play audio"
+                    aria-label={`Play audio: ${phrase.english}`}
                   >
                     {speakerIcon}
                   </button>
@@ -861,7 +865,7 @@ function MainApp() {
                       </div>
                       <button
                         onClick={() => speakPhrase(phrase.chinese, LANGUAGE_CODES['Mandarin'].code)} // Always speak Chinese from LLM suggestions
-                        className="flex-shrink-0 p-2 rounded-full bg-teal-500 text-white hover:bg-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-opacity-75"
+                        className="flex-shrink-0 p-2 rounded-full bg-teal-700 text-white hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-opacity-75"
                         title="Play audio"
                       >
                         {speakerIcon}
@@ -878,7 +882,7 @@ function MainApp() {
         {showLanguageChoicePopup && (
           <div className="popup-overlay" onClick={() => setShowLanguageChoicePopup(false)}> {/* Close on overlay click */}
             <div className="popup-content" onClick={(e) => e.stopPropagation()}> {/* Prevent clicks inside from closing */}
-              <button className="popup-close" onClick={() => setShowLanguageChoicePopup(false)}>
+              <button className="popup-close" aria-label="Close" onClick={() => setShowLanguageChoicePopup(false)}>
                 &times;
               </button>
               <h3 className="text-2xl font-bold text-teal-800 mb-4">I Speak...</h3>
@@ -1008,23 +1012,20 @@ function MainApp() {
         {/* QR Code Pop-up Modal */}
         {showQrPopup && (
           <div className="popup-overlay">
-            <div className="popup-content">
-              <button className="popup-close" onClick={() => setShowQrPopup(false)}>
+            <div className="popup-content" role="dialog" aria-modal="true" aria-labelledby="qr-popup-title">
+              <button className="popup-close" aria-label="Close" onClick={() => setShowQrPopup(false)}>
                 &times;
               </button>
-              <h3 className="text-2xl font-bold text-teal-800 mb-4">Directions to Centrelink</h3>
+              <h3 id="qr-popup-title" className="text-2xl font-bold text-teal-800 mb-4">Directions to Centrelink</h3>
               <p className="text-lg text-gray-700 mb-4">Scan this QR code for Google Maps directions (in Mandarin):</p>
-              {/* Google Map iframe */}
-              <iframe
-                src={centrelinkMapsEmbedUrl} // Using Embed API URL
-                width="100%"
-                height="300"
-                style={{ border: 0, borderRadius: '0.5rem', marginBottom: '1rem' }}
-                allowFullScreen=""
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Directions to Centrelink Hurstville"
-              ></iframe>
+              <a
+                href={centrelinkMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mb-4 text-teal-800 underline font-semibold"
+              >
+                Open directions in Google Maps (opens in a new tab)
+              </a>
               <img
                 src={qrCodeImageUrl}
                 alt="QR Code for Centrelink Directions"
