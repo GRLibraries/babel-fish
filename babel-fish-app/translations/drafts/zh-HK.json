@@ -1,0 +1,351 @@
+{
+  "lang": "zh-HK",
+  "name": "Cantonese",
+  "nativeName": "廣東話",
+  "phrases": [
+    {
+      "id": "staff_general_1",
+      "english": "Please follow me.",
+      "text": "請跟我嚟。",
+      "notes": "Register note for the whole file: used 你 (not 您) throughout: in spoken Cantonese 您 sounds Mandarin or stilted; politeness comes from 請 / 唔該 and sentence-final particles."
+    },
+    {
+      "id": "staff_general_2",
+      "english": "Do you prefer to speak Mandarin or Cantonese?",
+      "text": "請問你想講廣東話定普通話呢？",
+      "notes": "Reads as \"Do you prefer to speak Cantonese or Mandarin?\" (Cantonese named first, as the app reorders the English)."
+    },
+    {
+      "id": "staff_general_3",
+      "english": "I speak Mandarin.",
+      "text": "我識講普通話。",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_4",
+      "english": "I speak Cantonese.",
+      "text": "我識講廣東話。",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_5",
+      "english": "Please wait one moment",
+      "text": "唔該你等一陣。",
+      "notes": "English has no closing full stop (minor)."
+    },
+    {
+      "id": "staff_general_6",
+      "english": "I understand.",
+      "text": "我明白喇。",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_7",
+      "english": "Thank you.",
+      "text": "多謝你。",
+      "notes": "Alternative: 唔該晒, which is what HK service staff often say when thanking for a small action."
+    },
+    {
+      "id": "staff_general_8",
+      "english": "You are welcome.",
+      "text": "唔使客氣。",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_1",
+      "english": "Please show me your library card",
+      "text": "唔該你俾張借書證我睇吓。",
+      "notes": "Used 借書證 throughout, the Hong Kong Public Libraries term (current text used Simplified 图书证). English has no closing full stop (minor)."
+    },
+    {
+      "id": "staff_transactional_2",
+      "english": "Would you like to create a library card? It is free of charge.",
+      "text": "你想唔想辦張借書證呀？係免費㗎。",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_3",
+      "english": "Would you like to borrow these items?",
+      "text": "你係咪想借呢啲嘢呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_4",
+      "english": "Would you like to return these items?",
+      "text": "你係咪想還呢啲嘢呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_5",
+      "english": "The due date is listed on the library receipt.",
+      "text": "還書日期印咗喺圖書館收據上面。",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_6",
+      "english": "There is a fee for late and lost items.",
+      "text": "遲還或者遺失嘅物品都要收費㗎。",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_7",
+      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+      "text": "你張借書證已經過咗期。唔該你俾有相嘅身份證明文件我睇吓，等我核對你嘅資料。",
+      "notes": "English second sentence is a question but ends with a full stop (minor)."
+    },
+    {
+      "id": "staff_transactional_8",
+      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
+      "text": "唔該你俾有相嘅身份證明文件我睇吓，等我核對資料。如果冇有相嘅身份證明文件，就需要護照，加埋銀行月結單或者電話費單嘅副本。",
+      "notes": "English looks inconsistent: a passport is itself photo ID, so \"If no photo ID, a passport plus...\" is confusing. Staff may mean another document (e.g. birth certificate or Medicare card). Translated as written; please check the English."
+    },
+    {
+      "id": "staff_digital_1",
+      "english": "Would you like to use the internet?",
+      "text": "你想唔想上網呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_2",
+      "english": "Do you need help using the internet?",
+      "text": "你上網需唔需要幫手呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_3",
+      "english": "Would you like to use the printer?",
+      "text": "你想唔想用打印機呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_4",
+      "english": "Do you need help using the printer?",
+      "text": "你用打印機需唔需要幫手呀？",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_5",
+      "english": "How many copies do you need?",
+      "text": "你要印幾多份呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_1",
+      "english": "How do I renew my borrowed items?",
+      "text": "我借咗嘅嘢點樣續借呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_1",
+      "english": "I do not have a library card.",
+      "text": "我冇借書證。",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_2",
+      "english": "I would like to sign up for a library card.",
+      "text": "我想辦一張借書證。",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_3",
+      "english": "How much does it cost to join the library?",
+      "text": "辦借書證要幾多錢呀？",
+      "notes": "\"Joining the library\" rendered as getting a library card, which is how it is said in Cantonese. Alternative: 做圖書館會員要幾多錢呀？"
+    },
+    {
+      "id": "customer_general_2",
+      "english": "Can you assist me with reserving an item?",
+      "text": "你可唔可以幫我預約物品呀？",
+      "notes": "預約 is the HK library term for a reservation/hold. 物品 is a little formal; reviewer may prefer 預約借書 if most requests are for books."
+    },
+    {
+      "id": "customer_general_3",
+      "english": "How can I pay for my fees?",
+      "text": "我嘅費用要點樣交呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_4",
+      "english": "When is this item due back?",
+      "text": "呢樣嘢幾時要還呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_5",
+      "english": "Can I borrow this item?",
+      "text": "我可唔可以借呢樣嘢呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_6",
+      "english": "How long can I borrow items from the library?",
+      "text": "圖書館啲嘢可以借幾耐呀？",
+      "notes": "Replaces the wrong current text 我点样借几耐 (\"how do I borrow how long\")."
+    },
+    {
+      "id": "customer_general_7",
+      "english": "Where can I return these items?",
+      "text": "我可以喺邊度還呢啲嘢呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_8",
+      "english": "Is there a justice of the peace available today?",
+      "text": "今日有冇太平紳士喺度呀？",
+      "notes": "太平紳士 is the HK term for a justice of the peace and is widely used by Sydney Cantonese speakers for the Australian JP."
+    },
+    {
+      "id": "customer_layout_1",
+      "english": "Where is the bathroom?",
+      "text": "洗手間喺邊度呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_2",
+      "english": "Where is the Chinese section?",
+      "text": "中文區喺邊度呀？",
+      "notes": "Alternative: 中文書區."
+    },
+    {
+      "id": "customer_layout_3",
+      "english": "Are there any quiet spots to sit?",
+      "text": "有冇啲靜啲嘅地方可以坐呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_4",
+      "english": "Where is the children's section?",
+      "text": "兒童區喺邊度呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_5",
+      "english": "How do I get to Centrelink?",
+      "text": "我點樣去Centrelink呀？",
+      "notes": "Centrelink kept in Latin letters, as Sydney Cantonese speakers say it in English. Gloss for reviewers: 福利署 (government welfare agency). Check TTS pronunciation."
+    },
+    {
+      "id": "customer_layout_6",
+      "english": "How do I get to Council?",
+      "text": "我點樣去市政府呀？",
+      "notes": "Council rendered 市政府, the common Sydney Chinese term for a local council; could be 喬治河市政府 to be specific. Current text 市政局 is a former HK body and may confuse. Reviewer: confirm the community term."
+    },
+    {
+      "id": "customer_layout_7",
+      "english": "How do I get to the Seniors Centre?",
+      "text": "我點樣去長者中心呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_1",
+      "english": "How can I connect to the wifi?",
+      "text": "我點樣連Wi-Fi呀？",
+      "notes": "Cantonese speakers almost always say Wi-Fi. Check the TTS voice reads it in English; fallback: 我點樣連接無線網絡呀？"
+    },
+    {
+      "id": "customer_digital_2",
+      "english": "Are there public computers available with an internet connection?",
+      "text": "有冇可以上網嘅公用電腦呀？",
+      "notes": "公用電腦 is the usual HK term for public computers."
+    },
+    {
+      "id": "customer_digital_3",
+      "english": "I need help using a computer",
+      "text": "我用電腦需要幫手。",
+      "notes": "English has no closing full stop (minor)."
+    },
+    {
+      "id": "customer_digital_4",
+      "english": "I need help using the internet.",
+      "text": "我上網需要幫手。",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_5",
+      "english": "Are there printers available?",
+      "text": "有冇打印機用呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_6",
+      "english": "I need help using a printer.",
+      "text": "我用打印機需要幫手。",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_7",
+      "english": "Are there scanners available?",
+      "text": "有冇掃描器用呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_8",
+      "english": "I need help using a scanner",
+      "text": "我用掃描器需要幫手。",
+      "notes": "English has no closing full stop (minor)."
+    },
+    {
+      "id": "customer_digital_9",
+      "english": "How much does printing cost?",
+      "text": "打印要幾多錢呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_1",
+      "english": "Do you have Chinese language magazines?",
+      "text": "你哋有冇中文雜誌呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_2",
+      "english": "Do you have Chinese language DVDs?",
+      "text": "你哋有冇中文DVD呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_3",
+      "english": "Is there anyone here who can speak Mandarin?",
+      "text": "呢度有冇人識講普通話呀？",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_4",
+      "english": "Is there anyone here who can speak Cantonese?",
+      "text": "呢度有冇人識講廣東話呀？",
+      "notes": ""
+    }
+  ],
+  "ui": [
+    {
+      "id": "ui_for_staff",
+      "english": "For Staff",
+      "text": "職員用語",
+      "notes": "Literally \"staff phrases\"."
+    },
+    {
+      "id": "ui_for_customers",
+      "english": "For Customers",
+      "text": "讀者用語",
+      "notes": "HK libraries call customers 讀者 (\"readers\"). Alternative: 顧客用語."
+    },
+    {
+      "id": "ui_click_for_options",
+      "english": "Click for options",
+      "text": "按此查看選項",
+      "notes": "Standard HK written UI style. Colloquial alternative: 撳呢度睇選項."
+    },
+    {
+      "id": "ui_map_prompt",
+      "english": "Click on me for a map",
+      "text": "按我查看地圖",
+      "notes": "Colloquial alternative: 撳我睇地圖."
+    },
+    {
+      "id": "ui_language_name",
+      "english": "(the language name written in the language itself)",
+      "text": "廣東話",
+      "notes": "Chose 廣東話 over 粵語: it is what Sydney and HK Cantonese speakers call their language in everyday speech; 粵語 is more formal or academic and is the term Mandarin speakers tend to use."
+    }
+  ]
+}

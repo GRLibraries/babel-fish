@@ -1,0 +1,327 @@
+{
+  "lang": "mk-MK",
+  "name": "Macedonian",
+  "nativeName": "Македонски",
+  "phrases": [
+    {
+      "id": "staff_general_1",
+      "english": "Please follow me.",
+      "text": "Ве молам, следете ме.",
+      "notes": "Polite Вие forms capitalised (Вие, Ве, Ви, Вашата) throughout, as is usual in formal Macedonian."
+    },
+    {
+      "id": "staff_general_5",
+      "english": "Please wait one moment",
+      "text": "Ве молам, почекајте еден момент.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_6",
+      "english": "I understand.",
+      "text": "Разбирам.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_7",
+      "english": "Thank you.",
+      "text": "Ви благодарам.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_8",
+      "english": "You are welcome.",
+      "text": "Нема за што.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_1",
+      "english": "Please show me your library card",
+      "text": "Ве молам, покажете ми ја Вашата членска карта.",
+      "notes": "Library card = членска карта (membership card), the usual term in Macedonian libraries."
+    },
+    {
+      "id": "staff_transactional_2",
+      "english": "Would you like to create a library card? It is free of charge.",
+      "text": "Дали сакате да извадите членска карта? Таа е бесплатна.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_3",
+      "english": "Would you like to borrow these items?",
+      "text": "Дали сакате да ги позајмите овие материјали?",
+      "notes": "\"Items\" = материјали. Reviewer may prefer книги or предмети."
+    },
+    {
+      "id": "staff_transactional_4",
+      "english": "Would you like to return these items?",
+      "text": "Дали сакате да ги вратите овие материјали?",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_5",
+      "english": "The due date is listed on the library receipt.",
+      "text": "Датумот за враќање е наведен на потврдата од библиотеката.",
+      "notes": "Receipt = потврда. Alternative: сметка."
+    },
+    {
+      "id": "staff_transactional_6",
+      "english": "There is a fee for late and lost items.",
+      "text": "Се наплаќа надомест за доцнење и за изгубени материјали.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_7",
+      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+      "text": "Важноста на Вашата членска карта истече. Може ли да видам документ за идентификација со фотографија, за да ги потврдам Вашите податоци?",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_8",
+      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
+      "text": "Може ли да видам документ за идентификација со фотографија, за да ги потврдам Вашите податоци? Ако немате таков документ, потребни се пасош и копија од банкарски извод или сметка за телефон.",
+      "notes": "English source is clipped (\"If no photo ID\") and odd: a passport is itself photo ID. Translated as written; worth confirming the intended ID rule with staff."
+    },
+    {
+      "id": "staff_digital_1",
+      "english": "Would you like to use the internet?",
+      "text": "Дали сакате да го користите интернетот?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_2",
+      "english": "Do you need help using the internet?",
+      "text": "Дали Ви треба помош со интернетот?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_3",
+      "english": "Would you like to use the printer?",
+      "text": "Дали сакате да го користите печатачот?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_4",
+      "english": "Do you need help using the printer?",
+      "text": "Дали Ви треба помош со печатачот?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_5",
+      "english": "How many copies do you need?",
+      "text": "Колку копии Ви се потребни?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_1",
+      "english": "How do I renew my borrowed items?",
+      "text": "Како можам да го продолжам рокот на позајмените материјали?",
+      "notes": "\"Renew\" rendered as \"extend the loan period\"."
+    },
+    {
+      "id": "customer_transactional_1",
+      "english": "I do not have a library card.",
+      "text": "Немам членска карта за библиотеката.",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_2",
+      "english": "I would like to sign up for a library card.",
+      "text": "Сакам да извадам членска карта.",
+      "notes": "Present tense \"I want\" avoids the gendered conditional (би сакал / би сакала). Slightly more direct than \"I would like\"; reviewer check tone."
+    },
+    {
+      "id": "customer_transactional_3",
+      "english": "How much does it cost to join the library?",
+      "text": "Колку чини зачленувањето во библиотеката?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_2",
+      "english": "Can you assist me with reserving an item?",
+      "text": "Дали можете да ми помогнете да резервирам некој материјал?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_3",
+      "english": "How can I pay for my fees?",
+      "text": "Како можам да ги платам надоместоците?",
+      "notes": "Fees = надоместоци. Reviewer: check whether долгови (debts) or казни (fines) would be clearer."
+    },
+    {
+      "id": "customer_general_4",
+      "english": "When is this item due back?",
+      "text": "Кога треба да се врати овој материјал?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_5",
+      "english": "Can I borrow this item?",
+      "text": "Може ли да го позајмам овој материјал?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_6",
+      "english": "How long can I borrow items from the library?",
+      "text": "На колку време можам да позајмувам материјали од библиотеката?",
+      "notes": "Meaning: the loan period. Reviewer: check phrasing."
+    },
+    {
+      "id": "customer_general_7",
+      "english": "Where can I return these items?",
+      "text": "Каде можам да ги вратам овие материјали?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_8",
+      "english": "Is there a justice of the peace available today?",
+      "text": "Дали денес има лице овластено за заверка на документи?",
+      "notes": "English term: justice of the peace (JP). Rendered by meaning, \"a person authorised to certify documents\"; нотар (notary) avoided as it is a different, paid office. Reviewer: check whether the community uses a transliteration instead."
+    },
+    {
+      "id": "customer_layout_1",
+      "english": "Where is the bathroom?",
+      "text": "Каде е тоалетот?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_2",
+      "english": "Where is the Macedonian section?",
+      "text": "Каде е македонскиот оддел?",
+      "notes": "Means the Macedonian-language collection area."
+    },
+    {
+      "id": "customer_layout_3",
+      "english": "Are there any quiet spots to sit?",
+      "text": "Дали има мирни места каде што може да се седне?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_4",
+      "english": "Where is the children's section?",
+      "text": "Каде е детскиот оддел?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_5",
+      "english": "How do I get to Centrelink?",
+      "text": "Како да стигнам до Сентерлинк?",
+      "notes": "Centrelink transliterated in Cyrillic (Сентерлинк). Reviewer: confirm spelling used by the local community."
+    },
+    {
+      "id": "customer_layout_6",
+      "english": "How do I get to Council?",
+      "text": "Како да стигнам до општината?",
+      "notes": "\"Council\" = општина (local municipality, here Georges River Council)."
+    },
+    {
+      "id": "customer_layout_7",
+      "english": "How do I get to the Seniors Centre?",
+      "text": "Како да стигнам до Центарот за постари лица?",
+      "notes": "Seniors Centre = Центар за постари лица. Alternative: пензионерски клуб. Reviewer: pick whichever older Macedonian Australians would recognise."
+    },
+    {
+      "id": "customer_digital_1",
+      "english": "How can I connect to the wifi?",
+      "text": "Како да се поврзам на вај-фај?",
+      "notes": "wifi written in Cyrillic (вај-фај) as is common in Macedonian, for smoother text-to-speech."
+    },
+    {
+      "id": "customer_digital_2",
+      "english": "Are there public computers available with an internet connection?",
+      "text": "Дали има достапни јавни компјутери со интернет?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_3",
+      "english": "I need help using a computer",
+      "text": "Ми треба помош за користење компјутер.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_4",
+      "english": "I need help using the internet.",
+      "text": "Ми треба помош со интернетот.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_5",
+      "english": "Are there printers available?",
+      "text": "Дали има достапни печатачи?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_6",
+      "english": "I need help using a printer.",
+      "text": "Ми треба помош за користење печатач.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_7",
+      "english": "Are there scanners available?",
+      "text": "Дали има достапни скенери?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_8",
+      "english": "I need help using a scanner",
+      "text": "Ми треба помош за користење скенер.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_9",
+      "english": "How much does printing cost?",
+      "text": "Колку чини печатењето?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_1",
+      "english": "Do you have Macedonian language magazines?",
+      "text": "Дали имате списанија на македонски јазик?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_2",
+      "english": "Do you have Macedonian language DVDs?",
+      "text": "Дали имате ДВД-а на македонски јазик?",
+      "notes": "DVD written ДВД, plural ДВД-а. Reviewer: alternative ДВД-ја, or ДВД филмови. Check the voice reads ДВД as letters."
+    },
+    {
+      "id": "customer_language_3",
+      "english": "Is there anyone here who can speak Macedonian?",
+      "text": "Дали тука има некој што зборува македонски?",
+      "notes": "некој is the default generic \"someone\"."
+    }
+  ],
+  "ui": [
+    {
+      "id": "ui_for_staff",
+      "english": "For Staff",
+      "text": "За персоналот",
+      "notes": "Alternative: За вработените."
+    },
+    {
+      "id": "ui_for_customers",
+      "english": "For Customers",
+      "text": "За корисниците",
+      "notes": "корисници (users) is the standard Macedonian library term for patrons."
+    },
+    {
+      "id": "ui_click_for_options",
+      "english": "Click for options",
+      "text": "Притиснете за опции",
+      "notes": "Притиснете = press/tap."
+    },
+    {
+      "id": "ui_map_prompt",
+      "english": "Click on me for a map",
+      "text": "Притиснете тука за мапа",
+      "notes": "\"Click on me\" rendered as \"press here\"."
+    },
+    {
+      "id": "ui_language_name",
+      "english": "(the language name written in the language itself)",
+      "text": "Македонски",
+      "notes": ""
+    }
+  ]
+}

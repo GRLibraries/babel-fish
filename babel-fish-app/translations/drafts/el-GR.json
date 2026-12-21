@@ -1,0 +1,327 @@
+{
+  "lang": "el-GR",
+  "name": "Greek",
+  "nativeName": "Ελληνικά",
+  "phrases": [
+    {
+      "id": "staff_general_1",
+      "english": "Please follow me.",
+      "text": "Παρακαλώ, ακολουθήστε με.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_5",
+      "english": "Please wait one moment",
+      "text": "Παρακαλώ, περιμένετε μια στιγμή.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_6",
+      "english": "I understand.",
+      "text": "Καταλαβαίνω.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_7",
+      "english": "Thank you.",
+      "text": "Σας ευχαριστώ.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_8",
+      "english": "You are welcome.",
+      "text": "Παρακαλώ.",
+      "notes": "Standard reply to thanks. Alternative: Τίποτα."
+    },
+    {
+      "id": "staff_transactional_1",
+      "english": "Please show me your library card",
+      "text": "Παρακαλώ, δείξτε μου την κάρτα της βιβλιοθήκης σας.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_2",
+      "english": "Would you like to create a library card? It is free of charge.",
+      "text": "Θα θέλατε να βγάλετε κάρτα βιβλιοθήκης; Είναι δωρεάν.",
+      "notes": "Greek question mark (;) is used throughout, as is native."
+    },
+    {
+      "id": "staff_transactional_3",
+      "english": "Would you like to borrow these items?",
+      "text": "Θα θέλατε να δανειστείτε αυτά τα υλικά;",
+      "notes": "\"Items\" = υλικά (library materials). Reviewer may prefer αντικείμενα or βιβλία."
+    },
+    {
+      "id": "staff_transactional_4",
+      "english": "Would you like to return these items?",
+      "text": "Θα θέλατε να επιστρέψετε αυτά τα υλικά;",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_5",
+      "english": "The due date is listed on the library receipt.",
+      "text": "Η ημερομηνία επιστροφής αναγράφεται στην απόδειξη της βιβλιοθήκης.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_6",
+      "english": "There is a fee for late and lost items.",
+      "text": "Υπάρχει χρέωση για καθυστερημένα και χαμένα υλικά.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_7",
+      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+      "text": "Η κάρτα της βιβλιοθήκης σας έχει λήξει. Μπορώ να δω ένα έγγραφο ταυτότητας με φωτογραφία, για να επιβεβαιώσω τα στοιχεία σας;",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_8",
+      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
+      "text": "Μπορώ να δω ένα έγγραφο ταυτότητας με φωτογραφία, για να επιβεβαιώσω τα στοιχεία σας; Αν δεν έχετε, χρειάζεται διαβατήριο μαζί με αντίγραφο τραπεζικής κατάστασης λογαριασμού ή λογαριασμού τηλεφώνου.",
+      "notes": "English source is clipped (\"If no photo ID\") and odd: a passport is itself photo ID. Translated as written; worth confirming the intended ID rule with staff."
+    },
+    {
+      "id": "staff_digital_1",
+      "english": "Would you like to use the internet?",
+      "text": "Θα θέλατε να χρησιμοποιήσετε το ίντερνετ;",
+      "notes": "ίντερνετ chosen over the formal διαδίκτυο as more familiar to older Greek Australians."
+    },
+    {
+      "id": "staff_digital_2",
+      "english": "Do you need help using the internet?",
+      "text": "Χρειάζεστε βοήθεια με το ίντερνετ;",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_3",
+      "english": "Would you like to use the printer?",
+      "text": "Θα θέλατε να χρησιμοποιήσετε τον εκτυπωτή;",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_4",
+      "english": "Do you need help using the printer?",
+      "text": "Χρειάζεστε βοήθεια με τον εκτυπωτή;",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_5",
+      "english": "How many copies do you need?",
+      "text": "Πόσα αντίγραφα χρειάζεστε;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_1",
+      "english": "How do I renew my borrowed items?",
+      "text": "Πώς μπορώ να ανανεώσω τον δανεισμό των υλικών μου;",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_1",
+      "english": "I do not have a library card.",
+      "text": "Δεν έχω κάρτα βιβλιοθήκης.",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_2",
+      "english": "I would like to sign up for a library card.",
+      "text": "Θα ήθελα να βγάλω κάρτα βιβλιοθήκης.",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_3",
+      "english": "How much does it cost to join the library?",
+      "text": "Πόσο κοστίζει η εγγραφή στη βιβλιοθήκη;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_2",
+      "english": "Can you assist me with reserving an item?",
+      "text": "Μπορείτε να με βοηθήσετε να κάνω κράτηση για κάποιο υλικό;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_3",
+      "english": "How can I pay for my fees?",
+      "text": "Πώς μπορώ να πληρώσω τις χρεώσεις μου;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_4",
+      "english": "When is this item due back?",
+      "text": "Πότε πρέπει να επιστρέψω αυτό το υλικό;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_5",
+      "english": "Can I borrow this item?",
+      "text": "Μπορώ να δανειστώ αυτό το υλικό;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_6",
+      "english": "How long can I borrow items from the library?",
+      "text": "Για πόσο καιρό μπορώ να δανειστώ υλικά από τη βιβλιοθήκη;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_7",
+      "english": "Where can I return these items?",
+      "text": "Πού μπορώ να επιστρέψω αυτά τα υλικά;",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_8",
+      "english": "Is there a justice of the peace available today?",
+      "text": "Υπάρχει σήμερα κάποιος αρμόδιος για επικύρωση εγγράφων;",
+      "notes": "English term: justice of the peace (JP). Rendered by meaning, \"someone authorised to certify documents\", because ειρηνοδίκης is a Greek court judge and would mislead. κάποιος αρμόδιος is the default masculine generic."
+    },
+    {
+      "id": "customer_layout_1",
+      "english": "Where is the bathroom?",
+      "text": "Πού είναι η τουαλέτα;",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_2",
+      "english": "Where is the Greek section?",
+      "text": "Πού είναι το ελληνικό τμήμα;",
+      "notes": "Means the Greek-language collection area."
+    },
+    {
+      "id": "customer_layout_3",
+      "english": "Are there any quiet spots to sit?",
+      "text": "Υπάρχουν ήσυχα σημεία για να καθίσω;",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_4",
+      "english": "Where is the children's section?",
+      "text": "Πού είναι το παιδικό τμήμα;",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_5",
+      "english": "How do I get to Centrelink?",
+      "text": "Πώς μπορώ να πάω στο Σέντερλινκ;",
+      "notes": "Centrelink transliterated (Σέντερλινκ) so a Greek voice reads it cleanly. Greek Australians often write it in Latin; swap back if the reviewer prefers."
+    },
+    {
+      "id": "customer_layout_6",
+      "english": "How do I get to Council?",
+      "text": "Πώς μπορώ να πάω στον Δήμο;",
+      "notes": "\"Council\" = Δήμος (the local municipality). Alternative: στο Δημαρχείο (town hall)."
+    },
+    {
+      "id": "customer_layout_7",
+      "english": "How do I get to the Seniors Centre?",
+      "text": "Πώς μπορώ να πάω στο Κέντρο Ηλικιωμένων;",
+      "notes": "Seniors Centre = Κέντρο Ηλικιωμένων."
+    },
+    {
+      "id": "customer_digital_1",
+      "english": "How can I connect to the wifi?",
+      "text": "Πώς μπορώ να συνδεθώ στο wifi;",
+      "notes": "wifi kept in Latin, as Greeks normally write it. Check the voice reads it well; fallback γουάιφάι."
+    },
+    {
+      "id": "customer_digital_2",
+      "english": "Are there public computers available with an internet connection?",
+      "text": "Υπάρχουν διαθέσιμοι δημόσιοι υπολογιστές με σύνδεση στο ίντερνετ;",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_3",
+      "english": "I need help using a computer",
+      "text": "Χρειάζομαι βοήθεια με τη χρήση υπολογιστή.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_4",
+      "english": "I need help using the internet.",
+      "text": "Χρειάζομαι βοήθεια με το ίντερνετ.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_5",
+      "english": "Are there printers available?",
+      "text": "Υπάρχουν διαθέσιμοι εκτυπωτές;",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_6",
+      "english": "I need help using a printer.",
+      "text": "Χρειάζομαι βοήθεια με τη χρήση εκτυπωτή.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_7",
+      "english": "Are there scanners available?",
+      "text": "Υπάρχουν διαθέσιμα σκάνερ;",
+      "notes": "σκάνερ is the everyday word; formal alternative σαρωτές."
+    },
+    {
+      "id": "customer_digital_8",
+      "english": "I need help using a scanner",
+      "text": "Χρειάζομαι βοήθεια με τη χρήση σκάνερ.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_9",
+      "english": "How much does printing cost?",
+      "text": "Πόσο κοστίζει η εκτύπωση;",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_1",
+      "english": "Do you have Greek language magazines?",
+      "text": "Έχετε περιοδικά στα ελληνικά;",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_2",
+      "english": "Do you have Greek language DVDs?",
+      "text": "Έχετε DVD στα ελληνικά;",
+      "notes": "DVD kept in Latin, as normally written in Greek."
+    },
+    {
+      "id": "customer_language_3",
+      "english": "Is there anyone here who can speak Greek?",
+      "text": "Υπάρχει κάποιος εδώ που μιλάει ελληνικά;",
+      "notes": "κάποιος is the default masculine generic, normal in Greek for \"anyone\"."
+    }
+  ],
+  "ui": [
+    {
+      "id": "ui_for_staff",
+      "english": "For Staff",
+      "text": "Για το προσωπικό",
+      "notes": ""
+    },
+    {
+      "id": "ui_for_customers",
+      "english": "For Customers",
+      "text": "Για τους πελάτες",
+      "notes": "Alternative: Για τους χρήστες (library users)."
+    },
+    {
+      "id": "ui_click_for_options",
+      "english": "Click for options",
+      "text": "Πατήστε για επιλογές",
+      "notes": ""
+    },
+    {
+      "id": "ui_map_prompt",
+      "english": "Click on me for a map",
+      "text": "Πατήστε εδώ για χάρτη",
+      "notes": "\"Click on me\" rendered as \"press here\"."
+    },
+    {
+      "id": "ui_language_name",
+      "english": "(the language name written in the language itself)",
+      "text": "Ελληνικά",
+      "notes": ""
+    }
+  ]
+}

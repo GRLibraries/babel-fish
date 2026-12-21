@@ -9,14 +9,14 @@ Live site: https://cwrigh13.github.io/babel-fish/ (published from the `gh-pages`
 ## What it does now
 
 - **Two modes.** *For Staff* (21 phrases) and *For Customers* (31 phrases), grouped and filterable by category.
-- **Languages.** English and Mandarin (Simplified Chinese) are live. Arabic, Cantonese, Greek, Indonesian, Italian, Macedonian, Nepali and Spanish are in the code but hidden until native speakers have checked them (`ENABLED_LANGUAGE_CODES` in `src/App.jsx`, plus a `published` flag on each phrase).
-- **Recorded audio.** Each published phrase has an MP3 in English and Mandarin (`public/audio`), generated with ElevenLabs and committed to the repo. The play button appears only where a recording exists.
+- **Languages.** English plus Mandarin, Cantonese, Nepali, Greek, Arabic, Macedonian, Spanish, Italian and Indonesian (`ENABLED_LANGUAGE_CODES` in `src/App.jsx`). A phrase shows in a language only when it has a translation for it, so the four Mandarin/Cantonese-only phrases appear only in those two. Arabic text is laid out right to left. The translations were drafted on 22 December 2026 and are listed with reviewer notes in `babel-fish-app/translations/drafts/`.
+- **Recorded audio.** MP3s generated with ElevenLabs live in `public/audio`. The play button appears only where a recording exists. English and Mandarin have clips; the other languages get theirs from `scripts/generate-audio.mjs` (see `babel-fish-app/README.md`). 34 Mandarin lines were reworded on 22 December 2026 and their old clips still play the previous wording until they are regenerated.
 - **Directions to Centrelink Hurstville.** The customer phrase "How do I get to Centrelink?" opens a QR code and a link to Google Maps directions from Hurstville Library.
 - **Feedback.** A feedback button sends comments to a Formspree form for user testing.
 
 ## Planned, not built
 
-- The eight other languages, after native-speaker review. The Mandarin is also awaiting review.
+- Audio for the eight new languages, and regenerated audio for the reworded Mandarin lines.
 - AI phrase suggestions (Google Gemini). The code is present but switched off (`AI_SUGGESTIONS_ENABLED = false`) until there is a server-side way to keep the API key private.
 
 ## Run it locally

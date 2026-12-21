@@ -1,0 +1,327 @@
+{
+  "lang": "es-ES",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "phrases": [
+    {
+      "id": "staff_general_1",
+      "english": "Please follow me.",
+      "text": "Sígame, por favor.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_5",
+      "english": "Please wait one moment",
+      "text": "Espere un momento, por favor.",
+      "notes": "English source lacks a full stop."
+    },
+    {
+      "id": "staff_general_6",
+      "english": "I understand.",
+      "text": "Entiendo.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_7",
+      "english": "Thank you.",
+      "text": "Gracias.",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_8",
+      "english": "You are welcome.",
+      "text": "De nada.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_1",
+      "english": "Please show me your library card",
+      "text": "Por favor, muéstreme su tarjeta de la biblioteca.",
+      "notes": "'Tarjeta' is understood everywhere; Spain also says 'carné'. English source lacks a full stop."
+    },
+    {
+      "id": "staff_transactional_2",
+      "english": "Would you like to create a library card? It is free of charge.",
+      "text": "¿Desea obtener una tarjeta de la biblioteca? Es gratuita.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_3",
+      "english": "Would you like to borrow these items?",
+      "text": "¿Desea pedir prestados estos materiales?",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_4",
+      "english": "Would you like to return these items?",
+      "text": "¿Desea devolver estos materiales?",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_5",
+      "english": "The due date is listed on the library receipt.",
+      "text": "La fecha de devolución aparece en el recibo de la biblioteca.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_6",
+      "english": "There is a fee for late and lost items.",
+      "text": "Se cobra una tarifa por los materiales devueltos con retraso y por los perdidos.",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_7",
+      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+      "text": "Su tarjeta de la biblioteca ha vencido. ¿Me permite ver una identificación con fotografía para confirmar sus datos?",
+      "notes": "'Vencido' (Latin America) is also understood in Spain, where 'caducado' is more usual. English source ends with a full stop; translated as a question."
+    },
+    {
+      "id": "staff_transactional_8",
+      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
+      "text": "¿Me permite ver una identificación con fotografía para confirmar sus datos? Si no tiene una, necesitará su pasaporte y una copia de un estado de cuenta bancario o de una factura de teléfono.",
+      "notes": "English source is unclear: a passport is itself photo ID, so the second sentence contradicts itself. Translated literally; staff should confirm the rule. 'Estado de cuenta bancario' is Latin American; Spain says 'extracto bancario'."
+    },
+    {
+      "id": "staff_digital_1",
+      "english": "Would you like to use the internet?",
+      "text": "¿Desea usar internet?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_2",
+      "english": "Do you need help using the internet?",
+      "text": "¿Necesita ayuda para usar internet?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_3",
+      "english": "Would you like to use the printer?",
+      "text": "¿Desea usar la impresora?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_4",
+      "english": "Do you need help using the printer?",
+      "text": "¿Necesita ayuda para usar la impresora?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_5",
+      "english": "How many copies do you need?",
+      "text": "¿Cuántas copias necesita?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_1",
+      "english": "How do I renew my borrowed items?",
+      "text": "¿Cómo puedo renovar los materiales que tengo en préstamo?",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_1",
+      "english": "I do not have a library card.",
+      "text": "No tengo tarjeta de la biblioteca.",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_2",
+      "english": "I would like to sign up for a library card.",
+      "text": "Quisiera inscribirme para obtener una tarjeta de la biblioteca.",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_3",
+      "english": "How much does it cost to join the library?",
+      "text": "¿Cuánto cuesta inscribirse en la biblioteca?",
+      "notes": "Avoids 'hacerse socio', which is gendered."
+    },
+    {
+      "id": "customer_general_2",
+      "english": "Can you assist me with reserving an item?",
+      "text": "¿Puede ayudarme a reservar un material de la biblioteca?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_3",
+      "english": "How can I pay for my fees?",
+      "text": "¿Cómo puedo pagar mis cargos pendientes?",
+      "notes": "If 'fees' means overdue fines, 'multas' is the usual word."
+    },
+    {
+      "id": "customer_general_4",
+      "english": "When is this item due back?",
+      "text": "¿Cuándo hay que devolver este material?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_5",
+      "english": "Can I borrow this item?",
+      "text": "¿Puedo pedir prestado este material?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_6",
+      "english": "How long can I borrow items from the library?",
+      "text": "¿Por cuánto tiempo puedo tener prestados los materiales de la biblioteca?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_7",
+      "english": "Where can I return these items?",
+      "text": "¿Dónde puedo devolver estos materiales?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_8",
+      "english": "Is there a justice of the peace available today?",
+      "text": "¿Hay hoy alguien autorizado para certificar documentos y firmar como testigo?",
+      "notes": "English term: Justice of the Peace (JP). 'Juez de paz' was avoided because in Spain and Latin America it means a lay judge."
+    },
+    {
+      "id": "customer_layout_1",
+      "english": "Where is the bathroom?",
+      "text": "¿Dónde está el baño?",
+      "notes": "'Baño' is understood everywhere; Spain also says 'aseo' or 'servicio'."
+    },
+    {
+      "id": "customer_layout_2",
+      "english": "Where is the Spanish section?",
+      "text": "¿Dónde está la sección en español?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_3",
+      "english": "Are there any quiet spots to sit?",
+      "text": "¿Hay algún lugar tranquilo para sentarse?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_4",
+      "english": "Where is the children's section?",
+      "text": "¿Dónde está la sección infantil?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_5",
+      "english": "How do I get to Centrelink?",
+      "text": "¿Cómo llego a Centrelink?",
+      "notes": "Agency name kept in English. Reviewer: check the voice's pronunciation (a Spain voice may say 'thentrelink')."
+    },
+    {
+      "id": "customer_layout_6",
+      "english": "How do I get to Council?",
+      "text": "¿Cómo llego a las oficinas municipales?",
+      "notes": "'Council' (Georges River Council). Spain says 'ayuntamiento', much of Latin America 'municipalidad' or 'alcaldía'; 'oficinas municipales' is understood by all."
+    },
+    {
+      "id": "customer_layout_7",
+      "english": "How do I get to the Seniors Centre?",
+      "text": "¿Cómo llego al centro para personas mayores?",
+      "notes": "Seniors Centre. Spain also says 'centro de la tercera edad'."
+    },
+    {
+      "id": "customer_digital_1",
+      "english": "How can I connect to the wifi?",
+      "text": "¿Cómo puedo conectarme a la red wifi?",
+      "notes": "'La red wifi' sidesteps el/la wifi, which differs by region."
+    },
+    {
+      "id": "customer_digital_2",
+      "english": "Are there public computers available with an internet connection?",
+      "text": "¿Hay computadoras de uso público con conexión a internet?",
+      "notes": "Regional difference: 'computadora' (Latin America) vs 'ordenador' (Spain). Latin American form chosen because most Spanish speakers locally are Latin American; Spain speakers understand it."
+    },
+    {
+      "id": "customer_digital_3",
+      "english": "I need help using a computer",
+      "text": "Necesito ayuda para usar una computadora.",
+      "notes": "See computadora/ordenador note. English source lacks a full stop."
+    },
+    {
+      "id": "customer_digital_4",
+      "english": "I need help using the internet.",
+      "text": "Necesito ayuda para usar internet.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_5",
+      "english": "Are there printers available?",
+      "text": "¿Hay impresoras disponibles?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_6",
+      "english": "I need help using a printer.",
+      "text": "Necesito ayuda para usar una impresora.",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_7",
+      "english": "Are there scanners available?",
+      "text": "¿Hay escáneres disponibles?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_8",
+      "english": "I need help using a scanner",
+      "text": "Necesito ayuda para usar un escáner.",
+      "notes": "English source lacks a full stop."
+    },
+    {
+      "id": "customer_digital_9",
+      "english": "How much does printing cost?",
+      "text": "¿Cuánto cuesta imprimir?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_1",
+      "english": "Do you have Spanish language magazines?",
+      "text": "¿Tienen revistas en español?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_2",
+      "english": "Do you have Spanish language DVDs?",
+      "text": "¿Tienen DVD en español?",
+      "notes": "'DVD' is invariable in the plural. Spain voices say 'de uve de', Latin American 'de ve de'; both are understood."
+    },
+    {
+      "id": "customer_language_3",
+      "english": "Is there anyone here who can speak Spanish?",
+      "text": "¿Hay alguien aquí que hable español?",
+      "notes": ""
+    }
+  ],
+  "ui": [
+    {
+      "id": "ui_for_staff",
+      "english": "For Staff",
+      "text": "Para el personal",
+      "notes": ""
+    },
+    {
+      "id": "ui_for_customers",
+      "english": "For Customers",
+      "text": "Para el público",
+      "notes": "Gender-neutral; 'Para usuarios' is a common library alternative but grammatically masculine."
+    },
+    {
+      "id": "ui_click_for_options",
+      "english": "Click for options",
+      "text": "Haga clic para ver opciones",
+      "notes": "'Toque' (tap) may suit a touch screen better."
+    },
+    {
+      "id": "ui_map_prompt",
+      "english": "Click on me for a map",
+      "text": "Haga clic aquí para ver un mapa",
+      "notes": ""
+    },
+    {
+      "id": "ui_language_name",
+      "english": "(the language name written in the language itself)",
+      "text": "Español",
+      "notes": ""
+    }
+  ]
+}
