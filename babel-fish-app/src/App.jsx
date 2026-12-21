@@ -13,6 +13,7 @@ import FeedbackModal from './components/FeedbackModal';
 import LiveTestScenarios from './components/LiveTestScenarios';
 import { submitFeedback } from './services/feedback';
 import { initialPhrases } from './utils/initialPhrases';
+import { UI_TRANSLATIONS } from './utils/uiTranslations';
 
 
 // Define a custom order for staff categories
@@ -56,7 +57,7 @@ const PHRASES = initialPhrases.filter(phrase => phrase.published === true).sort(
 // Mapping of display names to BCP-47 language codes for SpeechSynthesisUtterance
 const LANGUAGE_CODES = {
   'Mandarin': { code: 'zh-CN', nativeName: '普通话' },
-  'Cantonese': { code: 'zh-HK', nativeName: '粤语' },
+  'Cantonese': { code: 'zh-HK', nativeName: '廣東話' },
   'Nepali': { code: 'ne-NP', nativeName: 'नेपाली' },
   'Greek': { code: 'el-GR', nativeName: 'Ελληνικά' },
   'Arabic': { code: 'ar-SA', nativeName: 'العربية' },
@@ -68,7 +69,7 @@ const LANGUAGE_CODES = {
 };
 
 // v1 release scope: only these languages appear anywhere in the UI
-const ENABLED_LANGUAGE_CODES = ['en-US', 'zh-CN'];
+const ENABLED_LANGUAGE_CODES = ['en-US', 'zh-CN', 'zh-HK', 'ne-NP', 'el-GR', 'ar-SA', 'mk-MK', 'es-ES', 'it-IT', 'id-ID'];
 const ENABLED_LANGUAGES = Object.keys(LANGUAGE_CODES).filter(langName => ENABLED_LANGUAGE_CODES.includes(LANGUAGE_CODES[langName].code));
 
 // Features held back from v1. Each stays dormant until its content is ready.
@@ -78,6 +79,13 @@ const TEST_SCENARIOS_ENABLED = false; // Scenarios reference languages and phras
 
 // Recorded audio clip for a phrase in a given language, served from public/audio
 const audioUrl = (phraseId, langCode) => `${import.meta.env.BASE_URL}audio/${phraseId}_${langCode}.mp3`;
+
+// Per-language helpers. A phrase is shown in a language only when it has a translation for it.
+const RTL_LANGUAGE_CODES = ['ar-SA'];
+const textDir = (langCode) => (RTL_LANGUAGE_CODES.includes(langCode) ? 'rtl' : 'ltr');
+const hasTranslation = (phrase, langCode) => Boolean(phrase.translations?.[langCode]);
+const englishFor = (phrase, langCode) => phrase.englishByLang?.[langCode] || phrase.english;
+const uiText = (langCode, key, fallback) => UI_TRANSLATIONS[langCode]?.[key] || fallback;
 
 // Custom brand colours (approximated from the Georges River Council website)
 const brandColors = {
@@ -96,40 +104,16 @@ const brandColors = {
 };
 
 // Standard Google Maps directions URL for QR code linking
-const centrelinkMapsUrl = "https://www.google.com/maps/dir/?api=1&origin=12-16%20MacMahon%20St,%20Hurstville%20NSW%202220,%20Australia&destination=125%20Forest%20Rd,%20Hurstville%20NSW%202220,%20Australia&travelmode=driving&hl=zh-CN";
+// Google Maps interface language for each app language code
+const MAPS_LANGUAGE = { 'zh-CN': 'zh-CN', 'zh-HK': 'zh-HK', 'ne-NP': 'ne', 'el-GR': 'el', 'ar-SA': 'ar', 'mk-MK': 'mk', 'es-ES': 'es', 'it-IT': 'it', 'id-ID': 'id', 'en-US': 'en' };
+const centrelinkMapsUrlFor = (langCode) => `https://www.google.com/maps/dir/?api=1&origin=12-16%20MacMahon%20St,%20Hurstville%20NSW%202220,%20Australia&destination=125%20Forest%20Rd,%20Hurstville%20NSW%202220,%20Australia&travelmode=driving&hl=${MAPS_LANGUAGE[langCode] || 'en'}`;
 
 // QR Code API URL (using a free public service) - Increased size to 200x200
 // This QR code will still link to the standard Google Maps directions URL, which is good for mobile devices.
-const qrCodeImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(centrelinkMapsUrl)}`;
+const qrCodeImageUrlFor = (langCode) => `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(centrelinkMapsUrlFor(langCode))}`;
 
 
-// Translations for QR Code prompt
-const QR_PROMPT_TRANSLATIONS = {
-  'zh-CN': '点击我获取地图',
-  'zh-HK': '點擊我獲取地圖',
-  'ne-NP': 'नक्साको लागि ममा क्लिक गर्नुहोस्',
-  'el-GR': 'Κάντε κλικ για χάρτη',
-  'ar-SA': 'انقر علي للحصول على خريطة',
-  'mk-MK': 'Кликнете на мене за карта',
-  'es-ES': 'Haz clic en mí para un map',
-  'it-IT': 'Clicca su di me per una mappa',
-  'id-ID': 'Klik saya untuk peta',
-  'en-US': 'Click on me for a map',
-};
 
-// Translations for "Click for options" prompt
-const CLICK_FOR_OPTIONS_PROMPT_TRANSLATIONS = {
-  'Mandarin': '点击获取选项',
-  'Cantonese': '點擊獲取選項',
-  'Nepali': 'विक विकल्पहरूको लागि क्लिक गर्नुहोस्',
-  'Greek': 'Κάντε κλικ για επιλογές',
-  'Arabic': 'انقر للاختيارات',
-  'Macedonian': 'Кликnete za opcii',
-  'Spanish': 'Haz clic para opciones',
-  'Italian': 'Clicca per le opzioni',
-  'Indonesian': 'Klik untuk opsi',
-  'English': 'Click for options',
-};
 
 
 
@@ -171,24 +155,36 @@ function MainApp() {
   // Audio: find which recorded clips exist so missing ones get no play button
   const [availableClips, setAvailableClips] = useState(() => new Set());
   const audioRef = useRef(null);
+  const checkedClipLanguages = useRef(new Set());
+  const staffLangCode = LANGUAGE_CODES[staffLanguage].code;
+  const customerLangCode = LANGUAGE_CODES[customerLanguage].code;
   useEffect(() => {
-    let cancelled = false;
-    const urls = PHRASES.flatMap(phrase => ENABLED_LANGUAGE_CODES.map(code => audioUrl(phrase.id, code)));
+    // Staff mode plays the staff language and the Mandarin/Cantonese chooser; customer mode plays English
+    const needed = ['en-US', staffLangCode, 'zh-CN', 'zh-HK'].filter(code => !checkedClipLanguages.current.has(code));
+    if (needed.length === 0) return;
+    needed.forEach(code => checkedClipLanguages.current.add(code));
+    const urls = PHRASES.flatMap(phrase => needed.filter(code => hasTranslation(phrase, code)).map(code => audioUrl(phrase.id, code)));
     Promise.all(urls.map(url =>
       fetch(url, { method: 'HEAD' })
         .then(res => (res.ok && (res.headers.get('content-type') || '').startsWith('audio/') ? url : null))
         .catch(() => null)
     )).then(found => {
-      if (!cancelled) setAvailableClips(new Set(found.filter(Boolean)));
+      setAvailableClips(prev => new Set([...prev, ...found.filter(Boolean)]));
     });
-    return () => { cancelled = true; };
-  }, []);
+  }, [staffLangCode]);
 
   const playClip = (url) => {
     if (audioRef.current) audioRef.current.pause();
     const audio = new Audio(url);
     audioRef.current = audio;
     audio.play().catch(err => console.warn('Audio playback failed:', err));
+  };
+
+  // Play the recorded clip for a phrase when there is one, otherwise fall back to the browser's voice
+  const playPhrase = (phrase, langCode) => {
+    const url = audioUrl(phrase.id, langCode);
+    if (availableClips.has(url)) playClip(url);
+    else speakPhrase(phrase.translations?.[langCode] || phrase.english, langCode);
   };
 
 
@@ -312,6 +308,9 @@ function MainApp() {
   // Filter phrases based on currentMode and staffSubcategoryFilter/customerSubcategoryFilter
   const filteredPhrases = phrases.filter(phrase => {
     if (phrase.type !== currentMode) {
+      return false;
+    }
+    if (!hasTranslation(phrase, currentMode === 'staff' ? staffLangCode : customerLangCode)) {
       return false;
     }
     if (currentMode === 'staff') {
@@ -573,14 +572,7 @@ function MainApp() {
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Staff</span><br />
             <span style={{ fontSize: '0.75rem' }}>
-              {(() => {
-                const staffTranslations = {
-                  'zh-CN': '为员工', 'zh-HK': '為員工', 'ne-NP': 'कर्मचारीहरूको लागि', 'el-GR': 'Για το Προσωπικό', 'ar-SA': 'للموظفين', 'mk-MK': 'За персонал', 'es-ES': 'Para el Personal', 'it-IT': 'Per il Personale', 'id-ID': 'Untuk Staf'
-                };
-                const currentSelectedLanguage = currentMode === 'staff' ? staffLanguage : customerLanguage;
-                const langCode = LANGUAGE_CODES[currentSelectedLanguage]?.code;
-                return staffTranslations[langCode] || 'For Staff';
-              })()}
+              {uiText(currentMode === 'staff' ? staffLangCode : customerLangCode, 'ui_for_staff', 'For Staff')}
             </span>
           </button>
           <button
@@ -589,14 +581,7 @@ function MainApp() {
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Customers</span><br />
             <span style={{ fontSize: '0.75rem' }}>
-              {(() => {
-                const customerTranslations = {
-                  'zh-CN': '为顾客', 'zh-HK': '為顧客', 'ne-NP': 'ग्राहकहरूको लागि', 'el-GR': 'Για τους Πελάτες', 'ar-SA': 'للعملاء', 'mk-MK': 'За клиенти', 'es-ES': 'Para Clientes', 'it-IT': 'Per i Clienti', 'id-ID': 'Untuk Pelanggan'
-                };
-                const currentSelectedLanguage = currentMode === 'staff' ? staffLanguage : customerLanguage;
-                const langCode = LANGUAGE_CODES[currentSelectedLanguage]?.code;
-                return customerTranslations[langCode] || 'For Customers';
-              })()}
+              {uiText(currentMode === 'staff' ? staffLangCode : customerLangCode, 'ui_for_customers', 'For Customers')}
             </span>
           </button>
         </div>
@@ -739,21 +724,18 @@ function MainApp() {
                             ? "Do you prefer to speak Cantonese or Mandarin?"
                             : "Do you prefer to speak Mandarin or Cantonese?"}
                         </p>
-                        <p className="text-lg font-semibold" style={{ color: brandColors.darkTeal }}> {/* Adjusted size */}
-                          {phrases.find(p => p.english === 'Do you prefer to speak Mandarin or Cantonese?').translations?.[LANGUAGE_CODES[staffLanguage].code] || 'Do you prefer to speak Mandarin or Cantonese?'}
+                        <p className="text-lg font-semibold" style={{ color: brandColors.darkTeal }} lang={staffLangCode}> {/* Adjusted size */}
+                          {phrases.find(p => p.english === 'Do you prefer to speak Mandarin or Cantonese?').translations?.[staffLangCode] || 'Do you prefer to speak Mandarin or Cantonese?'}
                         </p>
                         <br />
                         <span className="text-blue-600 text-sm font-semibold"> {/* Adjusted size */}
-                          Click for options ({CLICK_FOR_OPTIONS_PROMPT_TRANSLATIONS[staffLanguage] || 'Click for options'})
+                          Click for options ({uiText(staffLangCode, 'ui_click_for_options', 'Click for options')})
                         </span>
                       </div>
                       <button
                         onClick={(e) => {
                           e.stopPropagation();
-                          speakPhrase(
-                            phrases.find(p => p.english === 'Do you prefer to speak Mandarin or Cantonese?').translations?.[LANGUAGE_CODES[staffLanguage].code] || 'Do you prefer to speak Mandarin or Cantonese?',
-                            LANGUAGE_CODES[staffLanguage].code
-                          );
+                          playPhrase(phrases.find(p => p.english === 'Do you prefer to speak Mandarin or Cantonese?'), staffLangCode);
                         }}
                         className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                         style={{ backgroundColor: brandColors.primaryTeal, color: 'white', focusRingColor: brandColors.primaryTeal }}
@@ -770,7 +752,9 @@ function MainApp() {
               {groupedPhrases[category]
                 .filter(phrase => !(LANGUAGE_CHOICE_POPUP_ENABLED && (phrase.english === 'Do you prefer to speak Mandarin or Cantonese?' || phrase.english === 'I speak Mandarin.' || phrase.english === 'I speak Cantonese.')))
                 .map((phrase) => {
-                  const clipUrl = audioUrl(phrase.id, currentMode === 'staff' ? LANGUAGE_CODES[staffLanguage].code : 'en-US');
+                  const clipUrl = audioUrl(phrase.id, currentMode === 'staff' ? staffLangCode : 'en-US');
+                  const cardLangCode = currentMode === 'staff' ? staffLangCode : customerLangCode;
+                  const cardEnglish = englishFor(phrase, cardLangCode);
                   return (
                 <li
                   key={phrase.id}
@@ -779,18 +763,18 @@ function MainApp() {
                   <div className="flex-1 text-left mb-4">
                     {currentMode === 'staff' ? (
                       <>
-                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>{phrase.english}</p>
-                        <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }} lang={phrase.translations?.[LANGUAGE_CODES[staffLanguage].code] ? LANGUAGE_CODES[staffLanguage].code : 'en'}>
-                          {phrase.translations?.[LANGUAGE_CODES[staffLanguage].code] || phrase.english}
+                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>{cardEnglish}</p>
+                        <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }} lang={staffLangCode} dir={textDir(staffLangCode)}>
+                          {phrase.translations[staffLangCode]}
                         </p>
                       </>
                     ) : (
                       <>
-                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }} lang={phrase.translations?.[LANGUAGE_CODES[customerLanguage].code] ? LANGUAGE_CODES[customerLanguage].code : 'en'}>
-                          {phrase.translations?.[LANGUAGE_CODES[customerLanguage].code] || phrase.english}
+                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }} lang={customerLangCode} dir={textDir(customerLangCode)}>
+                          {phrase.translations[customerLangCode]}
                         </p>
                         <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }}>
-                          {phrase.english}
+                          {cardEnglish}
                           {phrase.english === 'How do I get to Centrelink?' && (
                             <>
                               <br />
@@ -798,10 +782,11 @@ function MainApp() {
                                 type="button"
                                 className="text-sm ml-0 italic underline"
                                 style={{color: brandColors.darkTeal}}
-                                lang={QR_PROMPT_TRANSLATIONS[LANGUAGE_CODES[customerLanguage].code] ? LANGUAGE_CODES[customerLanguage].code : 'en'}
+                                lang={customerLangCode}
+                                dir={textDir(customerLangCode)}
                                 onClick={() => setShowQrPopup(true)}
                               >
-                                {QR_PROMPT_TRANSLATIONS[LANGUAGE_CODES[customerLanguage].code] || 'Show me a map'}
+                                {uiText(customerLangCode, 'ui_map_prompt', 'Show me a map')}
                               </button>
                             </>
                           )}
@@ -818,7 +803,7 @@ function MainApp() {
                     className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                     style={{ backgroundColor: currentMode === 'staff' ? brandColors.darkTeal : brandColors.accentRed, color: 'white' }}
                     title="Play audio"
-                    aria-label={`Play audio: ${phrase.english}`}
+                    aria-label={`Play audio: ${cardEnglish}`}
                   >
                     {speakerIcon}
                   </button>
@@ -895,8 +880,7 @@ function MainApp() {
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const cantonesePhrase = initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff');
                         // Always speak the Cantonese version of "I speak Cantonese" and display its native form
-                        const textToSpeak = cantonesePhrase.translations[LANGUAGE_CODES['Cantonese'].code] || cantonesePhrase.english;
-                        speakPhrase(textToSpeak, LANGUAGE_CODES['Cantonese'].code);
+                        playPhrase(cantonesePhrase, LANGUAGE_CODES['Cantonese'].code);
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -908,7 +892,7 @@ function MainApp() {
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
-                            speakPhrase(initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff').translations[LANGUAGE_CODES['Cantonese'].code] || initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff').english, LANGUAGE_CODES['Cantonese'].code);
+                            playPhrase(initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff'), LANGUAGE_CODES['Cantonese'].code);
                           }}
                           className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                           style={{ backgroundColor: brandColors.primaryTeal, color: 'white', focusRingColor: brandColors.primaryTeal }}
@@ -922,8 +906,7 @@ function MainApp() {
                     {initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff') && (
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const mandarinPhrase = initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff');
-                        const textToSpeak = mandarinPhrase.translations[LANGUAGE_CODES['Mandarin'].code] || mandarinPhrase.english;
-                        speakPhrase(textToSpeak, LANGUAGE_CODES['Mandarin'].code);
+                        playPhrase(mandarinPhrase, LANGUAGE_CODES['Mandarin'].code);
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -935,7 +918,7 @@ function MainApp() {
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
-                            speakPhrase(initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff').translations[LANGUAGE_CODES['Mandarin'].code] || initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff').english, LANGUAGE_CODES['Mandarin'].code);
+                            playPhrase(initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff'), LANGUAGE_CODES['Mandarin'].code);
                           }}
                           className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                           style={{ backgroundColor: brandColors.primaryTeal, color: 'white', focusRingColor: brandColors.primaryTeal }}
@@ -952,8 +935,7 @@ function MainApp() {
                     {initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff') && (
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const mandarinPhrase = initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff');
-                        const textToSpeak = mandarinPhrase.translations[LANGUAGE_CODES['Mandarin'].code] || mandarinPhrase.english;
-                        speakPhrase(textToSpeak, LANGUAGE_CODES['Mandarin'].code);
+                        playPhrase(mandarinPhrase, LANGUAGE_CODES['Mandarin'].code);
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -965,7 +947,7 @@ function MainApp() {
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
-                            speakPhrase(initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff').translations[LANGUAGE_CODES['Mandarin'].code] || initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff').english, LANGUAGE_CODES['Mandarin'].code);
+                            playPhrase(initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff'), LANGUAGE_CODES['Mandarin'].code);
                           }}
                           className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                           style={{ backgroundColor: brandColors.primaryTeal, color: 'white', focusRingColor: brandColors.primaryTeal }}
@@ -979,8 +961,7 @@ function MainApp() {
                     {initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff') && (
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const cantonesePhrase = initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff');
-                        const textToSpeak = cantonesePhrase.translations[LANGUAGE_CODES['Cantonese'].code] || cantonesePhrase.english;
-                        speakPhrase(textToSpeak, LANGUAGE_CODES['Cantonese'].code);
+                        playPhrase(cantonesePhrase, LANGUAGE_CODES['Cantonese'].code);
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -992,7 +973,7 @@ function MainApp() {
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
-                            speakPhrase(cantonesePhrase.translations[LANGUAGE_CODES['Cantonese'].code] || cantonesePhrase.english, LANGUAGE_CODES['Cantonese'].code);
+                            playPhrase(initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff'), LANGUAGE_CODES['Cantonese'].code);
                           }}
                           className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                           style={{ backgroundColor: brandColors.primaryTeal, color: 'white', focusRingColor: brandColors.primaryTeal }}
@@ -1017,9 +998,9 @@ function MainApp() {
                 &times;
               </button>
               <h3 id="qr-popup-title" className="text-2xl font-bold text-teal-800 mb-4">Directions to Centrelink</h3>
-              <p className="text-lg text-gray-700 mb-4">Scan this QR code for Google Maps directions (in Mandarin):</p>
+              <p className="text-lg text-gray-700 mb-4">Scan this QR code for Google Maps directions in {customerLanguage}:</p>
               <a
-                href={centrelinkMapsUrl}
+                href={centrelinkMapsUrlFor(customerLangCode)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block mb-4 text-teal-800 underline font-semibold"
@@ -1027,7 +1008,7 @@ function MainApp() {
                 Open directions in Google Maps (opens in a new tab)
               </a>
               <img
-                src={qrCodeImageUrl}
+                src={qrCodeImageUrlFor(customerLangCode)}
                 alt="QR Code for Centrelink Directions"
                 className="w-48 h-48 object-contain mx-auto rounded-md" // Adjusted size for better fit with map
                 onError={(e) => {

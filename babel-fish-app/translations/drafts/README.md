@@ -1,6 +1,6 @@
 # Draft translations (not reviewed)
 
-Machine drafts made on 22 December 2026, one file per language. Nothing here is used by the app yet.
+Drafts made on 22 December 2026, one file per language. Court approved them for the app on 22 December; their text is now in `src/utils/initialPhrases.js` and `src/utils/uiTranslations.js`.
 
 Each file lists every phrase with its `text` and an optional `notes` field that flags wording a native speaker should check. The same content is in the review spreadsheet "Babel Fish translation review.xlsx", one tab per language.
 
