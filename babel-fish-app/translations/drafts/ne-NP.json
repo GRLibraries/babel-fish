@@ -1,0 +1,327 @@
+{
+  "lang": "ne-NP",
+  "name": "Nepali",
+  "nativeName": "नेपाली",
+  "phrases": [
+    {
+      "id": "staff_general_1",
+      "english": "Please follow me.",
+      "text": "कृपया मसँगै आउनुहोस्।",
+      "notes": "Literally \"please come with me\", more natural than a literal \"follow me\" (मलाई पछ्याउनुहोस्)."
+    },
+    {
+      "id": "staff_general_5",
+      "english": "Please wait one moment",
+      "text": "कृपया एक छिन पर्खनुहोस्।",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_6",
+      "english": "I understand.",
+      "text": "हजुर, मैले बुझेँ।",
+      "notes": "हजुर added as a polite service-desk acknowledgement; reviewer may drop it."
+    },
+    {
+      "id": "staff_general_7",
+      "english": "Thank you.",
+      "text": "धन्यवाद।",
+      "notes": ""
+    },
+    {
+      "id": "staff_general_8",
+      "english": "You are welcome.",
+      "text": "केही छैन।",
+      "notes": "Reply to thanks (\"it is nothing\"). स्वागत छ means \"welcome\" to a place, so avoided. Alternative: यो त मेरो कर्तव्य हो।"
+    },
+    {
+      "id": "staff_transactional_1",
+      "english": "Please show me your library card",
+      "text": "कृपया आफ्नो पुस्तकालय कार्ड देखाउनुहोस्।",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_2",
+      "english": "Would you like to create a library card? It is free of charge.",
+      "text": "के तपाईं पुस्तकालय कार्ड बनाउन चाहनुहुन्छ? यो निःशुल्क छ।",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_3",
+      "english": "Would you like to borrow these items?",
+      "text": "के तपाईं यी सामग्रीहरू सापटी लिन चाहनुहुन्छ?",
+      "notes": "\"Items\" translated as सामग्रीहरू (materials). Reviewer: check this reads naturally for books, DVDs etc."
+    },
+    {
+      "id": "staff_transactional_4",
+      "english": "Would you like to return these items?",
+      "text": "के तपाईं यी सामग्रीहरू फिर्ता गर्न चाहनुहुन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_5",
+      "english": "The due date is listed on the library receipt.",
+      "text": "फिर्ता गर्नुपर्ने मिति पुस्तकालयको रसिदमा लेखिएको छ।",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_6",
+      "english": "There is a fee for late and lost items.",
+      "text": "ढिलो फिर्ता गरिएका र हराएका सामग्रीहरूका लागि शुल्क लाग्छ।",
+      "notes": ""
+    },
+    {
+      "id": "staff_transactional_7",
+      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+      "text": "तपाईंको पुस्तकालय कार्डको म्याद सकिएको छ। तपाईंको विवरण पुष्टि गर्न, कृपया फोटो भएको परिचयपत्र देखाउन सक्नुहुन्छ?",
+      "notes": "Phrased as a polite request to the customer rather than \"may I see\"."
+    },
+    {
+      "id": "staff_transactional_8",
+      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
+      "text": "विवरण पुष्टि गर्न, के म तपाईंको फोटो भएको परिचयपत्र हेर्न सक्छु? फोटो भएको परिचयपत्र छैन भने, राहदानी र बैंक स्टेटमेन्ट वा फोन बिलको प्रतिलिपि चाहिन्छ।",
+      "notes": "English source is clipped (\"If no photo ID\") and odd: a passport is itself photo ID. Translated as written; worth confirming the intended ID rule with staff."
+    },
+    {
+      "id": "staff_digital_1",
+      "english": "Would you like to use the internet?",
+      "text": "के तपाईं इन्टरनेट प्रयोग गर्न चाहनुहुन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_2",
+      "english": "Do you need help using the internet?",
+      "text": "के तपाईंलाई इन्टरनेट प्रयोग गर्न सहयोग चाहिन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_3",
+      "english": "Would you like to use the printer?",
+      "text": "के तपाईं प्रिन्टर प्रयोग गर्न चाहनुहुन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_4",
+      "english": "Do you need help using the printer?",
+      "text": "के तपाईंलाई प्रिन्टर प्रयोग गर्न सहयोग चाहिन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "staff_digital_5",
+      "english": "How many copies do you need?",
+      "text": "तपाईंलाई कतिवटा प्रति चाहिन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_1",
+      "english": "How do I renew my borrowed items?",
+      "text": "मैले सापटी लिएका सामग्रीहरूको म्याद कसरी थप्ने?",
+      "notes": "\"Renew\" rendered as \"extend the loan period\" (म्याद थप्ने)."
+    },
+    {
+      "id": "customer_transactional_1",
+      "english": "I do not have a library card.",
+      "text": "मसँग पुस्तकालय कार्ड छैन।",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_2",
+      "english": "I would like to sign up for a library card.",
+      "text": "म पुस्तकालय कार्ड बनाउन चाहन्छु।",
+      "notes": ""
+    },
+    {
+      "id": "customer_transactional_3",
+      "english": "How much does it cost to join the library?",
+      "text": "पुस्तकालयको सदस्य बन्न कति पैसा लाग्छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_2",
+      "english": "Can you assist me with reserving an item?",
+      "text": "के तपाईं मलाई कुनै सामग्री आरक्षण गर्न सहयोग गर्न सक्नुहुन्छ?",
+      "notes": "आरक्षण = reservation. Reviewer: check whether रिजर्भ गर्न is more familiar to the community."
+    },
+    {
+      "id": "customer_general_3",
+      "english": "How can I pay for my fees?",
+      "text": "म आफ्नो शुल्क कसरी तिर्न सक्छु?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_4",
+      "english": "When is this item due back?",
+      "text": "यो सामग्री कहिले फिर्ता गर्नुपर्छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_5",
+      "english": "Can I borrow this item?",
+      "text": "के म यो सामग्री सापटी लिन सक्छु?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_6",
+      "english": "How long can I borrow items from the library?",
+      "text": "पुस्तकालयबाट कति समयसम्म सामग्री सापटी लिन सकिन्छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_7",
+      "english": "Where can I return these items?",
+      "text": "म यी सामग्रीहरू कहाँ फिर्ता गर्न सक्छु?",
+      "notes": ""
+    },
+    {
+      "id": "customer_general_8",
+      "english": "Is there a justice of the peace available today?",
+      "text": "के आज कागजात प्रमाणित गर्ने जस्टिस अफ द पिस उपलब्ध हुनुहुन्छ?",
+      "notes": "English term: justice of the peace (JP). No Nepali equivalent; transliterated in Devanagari with a meaning gloss (\"who certifies documents\"). Reviewer: check the transliteration."
+    },
+    {
+      "id": "customer_layout_1",
+      "english": "Where is the bathroom?",
+      "text": "शौचालय कहाँ छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_2",
+      "english": "Where is the Nepali section?",
+      "text": "नेपाली खण्ड कहाँ छ?",
+      "notes": "Means the Nepali-language collection area."
+    },
+    {
+      "id": "customer_layout_3",
+      "english": "Are there any quiet spots to sit?",
+      "text": "यहाँ बस्नका लागि शान्त ठाउँहरू छन्?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_4",
+      "english": "Where is the children's section?",
+      "text": "बालबालिकाको खण्ड कहाँ छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_layout_5",
+      "english": "How do I get to Centrelink?",
+      "text": "सेन्टरलिङ्क कसरी जाने?",
+      "notes": "Centrelink transliterated in Devanagari (सेन्टरलिङ्क) so the voice reads it smoothly. Reviewer: confirm this is how the community writes it."
+    },
+    {
+      "id": "customer_layout_6",
+      "english": "How do I get to Council?",
+      "text": "स्थानीय काउन्सिलको कार्यालयमा कसरी जाने?",
+      "notes": "\"Council\" = Georges River Council, rendered \"the local council office\" (काउन्सिल is the word Nepali Australians commonly use). Could add जर्जेस रिभर if wanted."
+    },
+    {
+      "id": "customer_layout_7",
+      "english": "How do I get to the Seniors Centre?",
+      "text": "ज्येष्ठ नागरिक केन्द्र कसरी जाने?",
+      "notes": "Seniors Centre = ज्येष्ठ नागरिक केन्द्र (senior citizens centre)."
+    },
+    {
+      "id": "customer_digital_1",
+      "english": "How can I connect to the wifi?",
+      "text": "म वाइफाइमा कसरी जडान हुन सक्छु?",
+      "notes": "wifi transliterated as वाइफाइ."
+    },
+    {
+      "id": "customer_digital_2",
+      "english": "Are there public computers available with an internet connection?",
+      "text": "के यहाँ इन्टरनेट जडान भएका सार्वजनिक कम्प्युटरहरू उपलब्ध छन्?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_3",
+      "english": "I need help using a computer",
+      "text": "मलाई कम्प्युटर प्रयोग गर्न सहयोग चाहिन्छ।",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_4",
+      "english": "I need help using the internet.",
+      "text": "मलाई इन्टरनेट प्रयोग गर्न सहयोग चाहिन्छ।",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_5",
+      "english": "Are there printers available?",
+      "text": "के यहाँ प्रिन्टरहरू उपलब्ध छन्?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_6",
+      "english": "I need help using a printer.",
+      "text": "मलाई प्रिन्टर प्रयोग गर्न सहयोग चाहिन्छ।",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_7",
+      "english": "Are there scanners available?",
+      "text": "के यहाँ स्क्यानरहरू उपलब्ध छन्?",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_8",
+      "english": "I need help using a scanner",
+      "text": "मलाई स्क्यानर प्रयोग गर्न सहयोग चाहिन्छ।",
+      "notes": ""
+    },
+    {
+      "id": "customer_digital_9",
+      "english": "How much does printing cost?",
+      "text": "प्रिन्ट गर्न कति पैसा लाग्छ?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_1",
+      "english": "Do you have Nepali language magazines?",
+      "text": "के तपाईंसँग नेपाली भाषाका पत्रिकाहरू छन्?",
+      "notes": ""
+    },
+    {
+      "id": "customer_language_2",
+      "english": "Do you have Nepali language DVDs?",
+      "text": "के तपाईंसँग नेपाली भाषाका डीभीडीहरू छन्?",
+      "notes": "DVD transliterated as डीभीडी."
+    },
+    {
+      "id": "customer_language_3",
+      "english": "Is there anyone here who can speak Nepali?",
+      "text": "के यहाँ नेपाली बोल्न सक्ने कोही हुनुहुन्छ?",
+      "notes": ""
+    }
+  ],
+  "ui": [
+    {
+      "id": "ui_for_staff",
+      "english": "For Staff",
+      "text": "कर्मचारीका लागि",
+      "notes": ""
+    },
+    {
+      "id": "ui_for_customers",
+      "english": "For Customers",
+      "text": "ग्राहकका लागि",
+      "notes": "Alternative: सेवाग्राहीका लागि (service users), which may suit a library better."
+    },
+    {
+      "id": "ui_click_for_options",
+      "english": "Click for options",
+      "text": "विकल्पहरूका लागि थिच्नुहोस्",
+      "notes": "थिच्नुहोस् = press/tap, suits a touch screen."
+    },
+    {
+      "id": "ui_map_prompt",
+      "english": "Click on me for a map",
+      "text": "नक्साका लागि यहाँ थिच्नुहोस्",
+      "notes": "\"Click on me\" rendered as \"press here\"."
+    },
+    {
+      "id": "ui_language_name",
+      "english": "(the language name written in the language itself)",
+      "text": "नेपाली",
+      "notes": ""
+    }
+  ]
+}
