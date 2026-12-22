@@ -532,13 +532,9 @@ function MainApp() {
         {/* Logo */}
         <div className="flex justify-center mb-6 p-6 rounded-lg" style={{ backgroundColor: brandColors.darkTeal }}> {/* Changed background and padding */}
           <img
-            src="https://georgesriver.spydus.com/api/maintenance/1.0/imagebrowser/image?blobName=a31cf63f-7e24-41d5-b1f8-c206bde45ce6.png" // Updated logo source
-            alt="Georges River Libraries Logo"
-            className="h-24 md:h-28 object-contain rounded-md"
-            onError={(e) => {
-              e.target.onerror = null;
-              e.target.src = "https://placehold.co/160x80/cccccc/333333?text=Logo+Error";
-            }}
+            src={`${import.meta.env.BASE_URL}grc-logo-white.png`} // White Georges River Council logo for teal backgrounds (Brand Guidelines 2022, p. 11), served with the app
+            alt="Georges River Council"
+            className="h-24 md:h-28 object-contain"
           />
         </div>
 
