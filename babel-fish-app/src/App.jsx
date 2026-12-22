@@ -175,6 +175,7 @@ function MainApp() {
 
   const playClip = (url) => {
     if (audioRef.current) audioRef.current.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     const audio = new Audio(url);
     audioRef.current = audio;
     audio.play().catch(err => console.warn('Audio playback failed:', err));
@@ -353,6 +354,8 @@ function MainApp() {
   // Function to speak phrase using browser's SpeechSynthesisUtterance
   const speakPhrase = (text, langCode) => {
     if ('speechSynthesis' in window) {
+      if (audioRef.current) audioRef.current.pause(); // Stop any clip so the two never overlap
+      window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = langCode; // Set language dynamically
       utterance.rate = 0.9; // Slightly slower for better clarity
@@ -567,18 +570,22 @@ function MainApp() {
             className={`button-base mt-2 ${currentMode === 'staff' ? 'button-primary-active' : 'button-primary-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Staff</span><br />
+            {(currentMode === 'staff' ? staffLangCode : customerLangCode) !== 'en-US' && (
             <span style={{ fontSize: '0.75rem' }}>
               {uiText(currentMode === 'staff' ? staffLangCode : customerLangCode, 'ui_for_staff', 'For Staff')}
             </span>
+            )}
           </button>
           <button
             onClick={() => setCurrentMode('customer')}
             className={`button-base mt-2 ${currentMode === 'customer' ? 'button-accent-active' : 'button-accent-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Customers</span><br />
+            {(currentMode === 'staff' ? staffLangCode : customerLangCode) !== 'en-US' && (
             <span style={{ fontSize: '0.75rem' }}>
               {uiText(currentMode === 'staff' ? staffLangCode : customerLangCode, 'ui_for_customers', 'For Customers')}
             </span>
+            )}
           </button>
         </div>
 
@@ -751,6 +758,13 @@ function MainApp() {
                   const clipUrl = audioUrl(phrase.id, currentMode === 'staff' ? staffLangCode : 'en-US');
                   const cardLangCode = currentMode === 'staff' ? staffLangCode : customerLangCode;
                   const cardEnglish = englishFor(phrase, cardLangCode);
+                  // The English clip says the default English, so a customer card whose English names their language uses the device voice
+                  const clipMatches = currentMode === 'staff' || cardEnglish === phrase.english;
+                  const playCard = () => {
+                    if (clipMatches && availableClips.has(clipUrl)) playClip(clipUrl);
+                    else if (currentMode === 'staff') speakPhrase(phrase.translations[staffLangCode], staffLangCode);
+                    else speakPhrase(cardEnglish, 'en-AU');
+                  };
                   return (
                 <li
                   key={phrase.id}
@@ -760,9 +774,11 @@ function MainApp() {
                     {currentMode === 'staff' ? (
                       <>
                         <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>{cardEnglish}</p>
+                        {staffLangCode !== 'en-US' && (
                         <p className="text-base font-medium text-start" style={{ color: brandColors.darkGreyText }} lang={staffLangCode} dir={textDir(staffLangCode)}>
                           {phrase.translations[staffLangCode]}
                         </p>
+                        )}
                       </>
                     ) : (
                       <>
@@ -790,11 +806,11 @@ function MainApp() {
                       </>
                     )}
                   </div>
-                  {availableClips.has(clipUrl) && (
+                  {(
                   <button
                     onClick={(e) => {
                       e.stopPropagation();
-                      playClip(clipUrl);
+                      playCard();
                     }}
                     className="flex-shrink-0 p-3 rounded-full shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-opacity-75"
                     style={{ backgroundColor: currentMode === 'staff' ? brandColors.darkTeal : brandColors.accentRed, color: 'white' }}
@@ -877,6 +893,7 @@ function MainApp() {
                         const cantonesePhrase = initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff');
                         // Always speak the Cantonese version of "I speak Cantonese" and display its native form
                         playPhrase(cantonesePhrase, LANGUAGE_CODES['Cantonese'].code);
+                        setStaffLanguage('Cantonese');
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -903,6 +920,7 @@ function MainApp() {
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const mandarinPhrase = initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff');
                         playPhrase(mandarinPhrase, LANGUAGE_CODES['Mandarin'].code);
+                        setStaffLanguage('Mandarin');
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -932,6 +950,7 @@ function MainApp() {
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const mandarinPhrase = initialPhrases.find(p => p.english === 'I speak Mandarin.' && p.type === 'staff');
                         playPhrase(mandarinPhrase, LANGUAGE_CODES['Mandarin'].code);
+                        setStaffLanguage('Mandarin');
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
@@ -958,6 +977,7 @@ function MainApp() {
                       <li className="phrase-card cursor-pointer" onClick={() => {
                         const cantonesePhrase = initialPhrases.find(p => p.english === 'I speak Cantonese.' && p.type === 'staff');
                         playPhrase(cantonesePhrase, LANGUAGE_CODES['Cantonese'].code);
+                        setStaffLanguage('Cantonese');
                         setShowLanguageChoicePopup(false);
                       }}>
                         <div className="flex-1 text-left">
