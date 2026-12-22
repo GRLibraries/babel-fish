@@ -207,6 +207,28 @@ function MainApp() {
   };
   const [customerSubcategoryFilter, setCustomerSubcategoryFilter] = useState('All'); // State for customer category filter
 
+  // Switching between For Staff and For Customers keeps the language and category.
+  // Categories match by their button name; one that only exists in the other mode falls back to All.
+  // English is staff-only, so a customer view opened from English keeps its last language,
+  // and coming back to staff keeps English unless the customer language was changed meanwhile.
+  const customerLanguageWhenLeftEnglish = useRef(null);
+  const switchMode = (mode) => {
+    if (mode === currentMode) return;
+    const keyFor = (map, category) => Object.keys(map).find(key => map[key] === category);
+    if (mode === 'customer') {
+      if (staffLanguage === 'English') customerLanguageWhenLeftEnglish.current = customerLanguage;
+      else { setCustomerLanguage(staffLanguage); customerLanguageWhenLeftEnglish.current = null; }
+      const key = keyFor(STAFF_SUBCATEGORY_DISPLAY_MAP, staffSubcategoryFilter);
+      setCustomerSubcategoryFilter(key && CUSTOMER_SUBCATEGORY_DISPLAY_MAP[key] ? CUSTOMER_SUBCATEGORY_DISPLAY_MAP[key] : 'All');
+    } else {
+      if (customerLanguageWhenLeftEnglish.current !== customerLanguage) setStaffLanguage(customerLanguage);
+      customerLanguageWhenLeftEnglish.current = null;
+      const key = keyFor(CUSTOMER_SUBCATEGORY_DISPLAY_MAP, customerSubcategoryFilter);
+      setStaffSubcategoryFilter(key && STAFF_SUBCATEGORY_DISPLAY_MAP[key] ? STAFF_SUBCATEGORY_DISPLAY_MAP[key] : 'All');
+    }
+    setCurrentMode(mode);
+  };
+
   // Only offer category filters that have published phrases
   const visibleStaffSubcategories = Object.entries(STAFF_SUBCATEGORY_DISPLAY_MAP)
     .filter(([, category]) => phrases.some(p => p.type === 'staff' && p.category === category));
@@ -566,7 +588,7 @@ function MainApp() {
         {/* Mode Toggle Buttons */}
         <div className="flex justify-center gap-4 mb-8">
           <button
-            onClick={() => setCurrentMode('staff')}
+            onClick={() => switchMode('staff')}
             className={`button-base mt-2 ${currentMode === 'staff' ? 'button-primary-active' : 'button-primary-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Staff</span><br />
@@ -577,7 +599,7 @@ function MainApp() {
             )}
           </button>
           <button
-            onClick={() => setCurrentMode('customer')}
+            onClick={() => switchMode('customer')}
             className={`button-base mt-2 ${currentMode === 'customer' ? 'button-accent-active' : 'button-accent-inactive'}`}
           >
             <span style={{ fontSize: '1.1rem', fontWeight: 'bold' }}>For Customers</span><br />
