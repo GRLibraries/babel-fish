@@ -764,13 +764,13 @@ function MainApp() {
                     {currentMode === 'staff' ? (
                       <>
                         <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }}>{cardEnglish}</p>
-                        <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }} lang={staffLangCode} dir={textDir(staffLangCode)}>
+                        <p className="text-base font-medium text-start" style={{ color: brandColors.darkGreyText }} lang={staffLangCode} dir={textDir(staffLangCode)}>
                           {phrase.translations[staffLangCode]}
                         </p>
                       </>
                     ) : (
                       <>
-                        <p className="text-lg font-semibold mb-1" style={{ color: brandColors.darkTeal }} lang={customerLangCode} dir={textDir(customerLangCode)}>
+                        <p className="text-lg font-semibold mb-1 text-start" style={{ color: brandColors.darkTeal }} lang={customerLangCode} dir={textDir(customerLangCode)}>
                           {phrase.translations[customerLangCode]}
                         </p>
                         <p className="text-base font-medium" style={{ color: brandColors.darkGreyText }}>
