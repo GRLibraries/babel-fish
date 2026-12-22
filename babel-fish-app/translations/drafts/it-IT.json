@@ -1,327 +1,327 @@
 {
-  "lang": "it-IT",
-  "name": "Italian",
-  "nativeName": "Italiano",
-  "phrases": [
-    {
-      "id": "staff_general_1",
-      "english": "Please follow me.",
-      "text": "Mi segua, per favore.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_5",
-      "english": "Please wait one moment",
-      "text": "Attenda un momento, per favore.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "staff_general_6",
-      "english": "I understand.",
-      "text": "Capisco.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_7",
-      "english": "Thank you.",
-      "text": "Grazie.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_8",
-      "english": "You are welcome.",
-      "text": "Prego.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_1",
-      "english": "Please show me your library card",
-      "text": "Mi mostri la sua tessera della biblioteca, per favore.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "staff_transactional_2",
-      "english": "Would you like to create a library card? It is free of charge.",
-      "text": "Desidera fare la tessera della biblioteca? È gratuita.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_3",
-      "english": "Would you like to borrow these items?",
-      "text": "Desidera prendere in prestito questi materiali?",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_4",
-      "english": "Would you like to return these items?",
-      "text": "Desidera restituire questi materiali?",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_5",
-      "english": "The due date is listed on the library receipt.",
-      "text": "La data di scadenza del prestito è indicata sulla ricevuta della biblioteca.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_6",
-      "english": "There is a fee for late and lost items.",
-      "text": "È previsto un costo per i materiali restituiti in ritardo e per quelli smarriti.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_7",
-      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
-      "text": "La sua tessera della biblioteca è scaduta. Posso vedere un documento d'identità con foto per confermare i suoi dati, per favore?",
-      "notes": "English source ends with a full stop; translated as a question."
-    },
-    {
-      "id": "staff_transactional_8",
-      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
-      "text": "Posso vedere un documento d'identità con foto per confermare i suoi dati? Se non ne ha uno, servono il passaporto e una copia di un estratto conto bancario o di una bolletta del telefono.",
-      "notes": "English source is unclear: a passport is itself photo ID, so the second sentence contradicts itself. Translated literally; staff should confirm the rule."
-    },
-    {
-      "id": "staff_digital_1",
-      "english": "Would you like to use the internet?",
-      "text": "Desidera usare internet?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_2",
-      "english": "Do you need help using the internet?",
-      "text": "Ha bisogno di aiuto per usare internet?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_3",
-      "english": "Would you like to use the printer?",
-      "text": "Desidera usare la stampante?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_4",
-      "english": "Do you need help using the printer?",
-      "text": "Ha bisogno di aiuto per usare la stampante?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_5",
-      "english": "How many copies do you need?",
-      "text": "Quante copie le servono?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_1",
-      "english": "How do I renew my borrowed items?",
-      "text": "Come posso rinnovare il prestito dei materiali che ho preso?",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_1",
-      "english": "I do not have a library card.",
-      "text": "Non ho la tessera della biblioteca.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_2",
-      "english": "I would like to sign up for a library card.",
-      "text": "Vorrei fare la tessera della biblioteca.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_3",
-      "english": "How much does it cost to join the library?",
-      "text": "Quanto costa iscriversi alla biblioteca?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_2",
-      "english": "Can you assist me with reserving an item?",
-      "text": "Può aiutarmi a fare una prenotazione?",
-      "notes": "Literally 'help me make a reservation'. 'Prenotare un documento' is the library term but could be confused with an ID document."
-    },
-    {
-      "id": "customer_general_3",
-      "english": "How can I pay for my fees?",
-      "text": "Come posso pagare quello che devo alla biblioteca?",
-      "notes": "Literally 'what I owe the library'."
-    },
-    {
-      "id": "customer_general_4",
-      "english": "When is this item due back?",
-      "text": "Quando scade il prestito di questo materiale?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_5",
-      "english": "Can I borrow this item?",
-      "text": "Posso prendere in prestito questo materiale?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_6",
-      "english": "How long can I borrow items from the library?",
-      "text": "Per quanto tempo posso tenere in prestito i materiali della biblioteca?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_7",
-      "english": "Where can I return these items?",
-      "text": "Dove posso restituire questi materiali?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_8",
-      "english": "Is there a justice of the peace available today?",
-      "text": "Oggi è disponibile una persona autorizzata ad autenticare documenti e firme?",
-      "notes": "English term: Justice of the Peace (JP). 'Giudice di pace' was avoided because in Italy it is a judge."
-    },
-    {
-      "id": "customer_layout_1",
-      "english": "Where is the bathroom?",
-      "text": "Dov'è il bagno?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_2",
-      "english": "Where is the Italian section?",
-      "text": "Dov'è la sezione in lingua italiana?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_3",
-      "english": "Are there any quiet spots to sit?",
-      "text": "Ci sono posti tranquilli dove sedersi?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_4",
-      "english": "Where is the children's section?",
-      "text": "Dov'è la sezione per bambini?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_5",
-      "english": "How do I get to Centrelink?",
-      "text": "Come arrivo a Centrelink?",
-      "notes": "Agency name kept in English. Reviewer: an Italian voice may read it as 'Chentrelink'; check the audio and use a pronunciation override if needed."
-    },
-    {
-      "id": "customer_layout_6",
-      "english": "How do I get to Council?",
-      "text": "Come arrivo al Comune?",
-      "notes": "'Comune' is the Italian word for the local council (Georges River Council)."
-    },
-    {
-      "id": "customer_layout_7",
-      "english": "How do I get to the Seniors Centre?",
-      "text": "Come arrivo al centro per anziani?",
-      "notes": "Seniors Centre."
-    },
-    {
-      "id": "customer_digital_1",
-      "english": "How can I connect to the wifi?",
-      "text": "Come posso collegarmi al wifi?",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_2",
-      "english": "Are there public computers available with an internet connection?",
-      "text": "Ci sono computer pubblici con connessione a internet?",
-      "notes": "'Computer' and 'internet' are standard Italian."
-    },
-    {
-      "id": "customer_digital_3",
-      "english": "I need help using a computer",
-      "text": "Ho bisogno di aiuto per usare un computer.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_4",
-      "english": "I need help using the internet.",
-      "text": "Ho bisogno di aiuto per usare internet.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_5",
-      "english": "Are there printers available?",
-      "text": "Ci sono stampanti disponibili?",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_6",
-      "english": "I need help using a printer.",
-      "text": "Ho bisogno di aiuto per usare una stampante.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_7",
-      "english": "Are there scanners available?",
-      "text": "Ci sono scanner disponibili?",
-      "notes": "'Scanner' is the standard Italian loanword (invariable plural)."
-    },
-    {
-      "id": "customer_digital_8",
-      "english": "I need help using a scanner",
-      "text": "Ho bisogno di aiuto per usare uno scanner.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_9",
-      "english": "How much does printing cost?",
-      "text": "Quanto costa stampare?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_1",
-      "english": "Do you have Italian language magazines?",
-      "text": "Avete riviste in italiano?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_2",
-      "english": "Do you have Italian language DVDs?",
-      "text": "Avete DVD in italiano?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_3",
-      "english": "Is there anyone here who can speak Italian?",
-      "text": "C'è qualcuno qui che parla italiano?",
-      "notes": ""
-    }
-  ],
-  "ui": [
-    {
-      "id": "ui_for_staff",
-      "english": "For Staff",
-      "text": "Per il personale",
-      "notes": ""
-    },
-    {
-      "id": "ui_for_customers",
-      "english": "For Customers",
-      "text": "Per il pubblico",
-      "notes": "Gender-neutral; 'Per gli utenti' is a common library alternative."
-    },
-    {
-      "id": "ui_click_for_options",
-      "english": "Click for options",
-      "text": "Clicchi per vedere le opzioni",
-      "notes": "Polite Lei form to match the phrases; many Italian interfaces use informal 'Clicca' instead."
-    },
-    {
-      "id": "ui_map_prompt",
-      "english": "Click on me for a map",
-      "text": "Clicchi qui per vedere la mappa",
-      "notes": ""
-    },
-    {
-      "id": "ui_language_name",
-      "english": "(the language name written in the language itself)",
-      "text": "Italiano",
-      "notes": ""
-    }
-  ]
+ "lang": "it-IT",
+ "name": "Italian",
+ "nativeName": "Italiano",
+ "phrases": [
+  {
+   "id": "staff_general_1",
+   "english": "Please follow me.",
+   "text": "Mi segua, per favore.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_5",
+   "english": "Please wait one moment",
+   "text": "Attenda un momento, per favore.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "staff_general_6",
+   "english": "I understand.",
+   "text": "Capisco.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_7",
+   "english": "Thank you.",
+   "text": "Grazie.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_8",
+   "english": "You are welcome.",
+   "text": "Prego.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_1",
+   "english": "Please show me your library card",
+   "text": "Mi mostri la sua tessera della biblioteca, per favore.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "staff_transactional_2",
+   "english": "Would you like to create a library card? It is free of charge.",
+   "text": "Desidera fare la tessera della biblioteca? È gratuita.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_3",
+   "english": "Would you like to borrow these items?",
+   "text": "Desidera prendere in prestito questi materiali?",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_4",
+   "english": "Would you like to return these items?",
+   "text": "Desidera restituire questi materiali?",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_5",
+   "english": "The due date is listed on the library receipt.",
+   "text": "La data di scadenza del prestito è indicata sulla ricevuta della biblioteca.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_6",
+   "english": "There is a fee for late and lost items.",
+   "text": "È previsto un costo per i materiali restituiti in ritardo e per quelli smarriti.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_7",
+   "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+   "text": "La sua tessera della biblioteca è scaduta. Posso vedere un documento d'identità con foto per confermare i suoi dati, per favore?",
+   "notes": "English source ends with a full stop; translated as a question."
+  },
+  {
+   "id": "staff_transactional_8",
+   "english": "Please show me ID with your NSW address on it. If you don't have one, please show two other forms of ID.",
+   "text": "Mi mostri un documento d'identità con il Suo indirizzo nel Nuovo Galles del Sud, per favore. Se non ce l'ha, mi mostri altri due documenti di riconoscimento.",
+   "notes": "Reworded 22 Dec 2026 to match the library FAQ: ID with an NSW address, or two other forms of ID."
+  },
+  {
+   "id": "staff_digital_1",
+   "english": "Would you like to use the internet?",
+   "text": "Desidera usare internet?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_2",
+   "english": "Do you need help using the internet?",
+   "text": "Ha bisogno di aiuto per usare internet?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_3",
+   "english": "Would you like to use the printer?",
+   "text": "Desidera usare la stampante?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_4",
+   "english": "Do you need help using the printer?",
+   "text": "Ha bisogno di aiuto per usare la stampante?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_5",
+   "english": "How many copies do you need?",
+   "text": "Quante copie le servono?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_1",
+   "english": "How do I renew my borrowed items?",
+   "text": "Come posso rinnovare il prestito dei materiali che ho preso?",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_1",
+   "english": "I do not have a library card.",
+   "text": "Non ho la tessera della biblioteca.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_2",
+   "english": "I would like to sign up for a library card.",
+   "text": "Vorrei fare la tessera della biblioteca.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_3",
+   "english": "How much does it cost to join the library?",
+   "text": "Quanto costa iscriversi alla biblioteca?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_2",
+   "english": "Can you assist me with reserving an item?",
+   "text": "Può aiutarmi a fare una prenotazione?",
+   "notes": "Literally 'help me make a reservation'. 'Prenotare un documento' is the library term but could be confused with an ID document."
+  },
+  {
+   "id": "customer_general_3",
+   "english": "How can I pay for my fees?",
+   "text": "Come posso pagare quello che devo alla biblioteca?",
+   "notes": "Literally 'what I owe the library'."
+  },
+  {
+   "id": "customer_general_4",
+   "english": "When is this item due back?",
+   "text": "Quando scade il prestito di questo materiale?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_5",
+   "english": "Can I borrow this item?",
+   "text": "Posso prendere in prestito questo materiale?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_6",
+   "english": "How long can I borrow items from the library?",
+   "text": "Per quanto tempo posso tenere in prestito i materiali della biblioteca?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_7",
+   "english": "Where can I return these items?",
+   "text": "Dove posso restituire questi materiali?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_8",
+   "english": "Is there a justice of the peace available today?",
+   "text": "Oggi è disponibile una persona autorizzata ad autenticare documenti e firme?",
+   "notes": "English term: Justice of the Peace (JP). 'Giudice di pace' was avoided because in Italy it is a judge."
+  },
+  {
+   "id": "customer_layout_1",
+   "english": "Where is the bathroom?",
+   "text": "Dov'è il bagno?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_2",
+   "english": "Where is the Italian section?",
+   "text": "Dov'è la sezione in lingua italiana?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_3",
+   "english": "Are there any quiet spots to sit?",
+   "text": "Ci sono posti tranquilli dove sedersi?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_4",
+   "english": "Where is the children's section?",
+   "text": "Dov'è la sezione per bambini?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_5",
+   "english": "How do I get to Centrelink?",
+   "text": "Come arrivo a Centrelink?",
+   "notes": "Agency name kept in English. Reviewer: an Italian voice may read it as 'Chentrelink'; check the audio and use a pronunciation override if needed."
+  },
+  {
+   "id": "customer_layout_6",
+   "english": "How do I get to Council?",
+   "text": "Come arrivo al Comune?",
+   "notes": "'Comune' is the Italian word for the local council (Georges River Council)."
+  },
+  {
+   "id": "customer_layout_7",
+   "english": "How do I get to the Seniors Centre?",
+   "text": "Come arrivo al centro per anziani?",
+   "notes": "Seniors Centre."
+  },
+  {
+   "id": "customer_digital_1",
+   "english": "How can I connect to the wifi?",
+   "text": "Come posso collegarmi al wifi?",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_2",
+   "english": "Are there public computers available with an internet connection?",
+   "text": "Ci sono computer pubblici con connessione a internet?",
+   "notes": "'Computer' and 'internet' are standard Italian."
+  },
+  {
+   "id": "customer_digital_3",
+   "english": "I need help using a computer",
+   "text": "Ho bisogno di aiuto per usare un computer.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_4",
+   "english": "I need help using the internet.",
+   "text": "Ho bisogno di aiuto per usare internet.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_5",
+   "english": "Are there printers available?",
+   "text": "Ci sono stampanti disponibili?",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_6",
+   "english": "I need help using a printer.",
+   "text": "Ho bisogno di aiuto per usare una stampante.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_7",
+   "english": "Are there scanners available?",
+   "text": "Ci sono scanner disponibili?",
+   "notes": "'Scanner' is the standard Italian loanword (invariable plural)."
+  },
+  {
+   "id": "customer_digital_8",
+   "english": "I need help using a scanner",
+   "text": "Ho bisogno di aiuto per usare uno scanner.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_9",
+   "english": "How much does printing cost?",
+   "text": "Quanto costa stampare?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_1",
+   "english": "Do you have Italian language magazines?",
+   "text": "Avete riviste in italiano?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_2",
+   "english": "Do you have Italian language DVDs?",
+   "text": "Avete DVD in italiano?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_3",
+   "english": "Is there anyone here who can speak Italian?",
+   "text": "C'è qualcuno qui che parla italiano?",
+   "notes": ""
+  }
+ ],
+ "ui": [
+  {
+   "id": "ui_for_staff",
+   "english": "For Staff",
+   "text": "Per il personale",
+   "notes": ""
+  },
+  {
+   "id": "ui_for_customers",
+   "english": "For Customers",
+   "text": "Per il pubblico",
+   "notes": "Gender-neutral; 'Per gli utenti' is a common library alternative."
+  },
+  {
+   "id": "ui_click_for_options",
+   "english": "Click for options",
+   "text": "Clicchi per vedere le opzioni",
+   "notes": "Polite Lei form to match the phrases; many Italian interfaces use informal 'Clicca' instead."
+  },
+  {
+   "id": "ui_map_prompt",
+   "english": "Click on me for a map",
+   "text": "Clicchi qui per vedere la mappa",
+   "notes": ""
+  },
+  {
+   "id": "ui_language_name",
+   "english": "(the language name written in the language itself)",
+   "text": "Italiano",
+   "notes": ""
+  }
+ ]
 }
