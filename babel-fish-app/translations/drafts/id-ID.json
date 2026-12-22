@@ -1,327 +1,327 @@
 {
-  "lang": "id-ID",
-  "name": "Indonesian",
-  "nativeName": "Bahasa Indonesia",
-  "phrases": [
-    {
-      "id": "staff_general_1",
-      "english": "Please follow me.",
-      "text": "Silakan ikuti saya.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_5",
-      "english": "Please wait one moment",
-      "text": "Mohon tunggu sebentar.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "staff_general_6",
-      "english": "I understand.",
-      "text": "Saya mengerti.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_7",
-      "english": "Thank you.",
-      "text": "Terima kasih.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_8",
-      "english": "You are welcome.",
-      "text": "Sama-sama.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_1",
-      "english": "Please show me your library card",
-      "text": "Mohon tunjukkan kartu perpustakaan Anda.",
-      "notes": "'Anda' used throughout: neutral and standard in service settings. 'Bapak/Ibu' is warmer but forces a gender choice. English source lacks a full stop."
-    },
-    {
-      "id": "staff_transactional_2",
-      "english": "Would you like to create a library card? It is free of charge.",
-      "text": "Apakah Anda ingin membuat kartu perpustakaan? Tidak dipungut biaya.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_3",
-      "english": "Would you like to borrow these items?",
-      "text": "Apakah Anda ingin meminjam koleksi ini?",
-      "notes": "'Koleksi' is the usual Indonesian library word for items; 'barang' would sound like goods."
-    },
-    {
-      "id": "staff_transactional_4",
-      "english": "Would you like to return these items?",
-      "text": "Apakah Anda ingin mengembalikan koleksi ini?",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_5",
-      "english": "The due date is listed on the library receipt.",
-      "text": "Batas tanggal pengembalian tercantum pada struk perpustakaan.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_6",
-      "english": "There is a fee for late and lost items.",
-      "text": "Ada biaya untuk koleksi yang terlambat dikembalikan atau hilang.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_7",
-      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
-      "text": "Kartu perpustakaan Anda sudah tidak berlaku. Boleh saya lihat kartu identitas berfoto Anda untuk memastikan data Anda?",
-      "notes": "English source ends with a full stop; translated as a question."
-    },
-    {
-      "id": "staff_transactional_8",
-      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
-      "text": "Boleh saya lihat kartu identitas berfoto Anda untuk memastikan data? Jika tidak ada kartu identitas berfoto, diperlukan paspor beserta salinan rekening koran bank atau tagihan telepon.",
-      "notes": "English source is unclear: a passport is itself photo ID, so the second sentence contradicts itself. Translated literally; staff should confirm the rule."
-    },
-    {
-      "id": "staff_digital_1",
-      "english": "Would you like to use the internet?",
-      "text": "Apakah Anda ingin menggunakan internet?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_2",
-      "english": "Do you need help using the internet?",
-      "text": "Apakah Anda perlu bantuan menggunakan internet?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_3",
-      "english": "Would you like to use the printer?",
-      "text": "Apakah Anda ingin menggunakan printer?",
-      "notes": "'Printer' is the everyday word; formal term is 'pencetak'."
-    },
-    {
-      "id": "staff_digital_4",
-      "english": "Do you need help using the printer?",
-      "text": "Apakah Anda perlu bantuan menggunakan printer?",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_5",
-      "english": "How many copies do you need?",
-      "text": "Berapa salinan yang Anda perlukan?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_1",
-      "english": "How do I renew my borrowed items?",
-      "text": "Bagaimana cara memperpanjang pinjaman saya?",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_1",
-      "english": "I do not have a library card.",
-      "text": "Saya tidak punya kartu perpustakaan.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_2",
-      "english": "I would like to sign up for a library card.",
-      "text": "Saya ingin mendaftar untuk mendapatkan kartu perpustakaan.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_3",
-      "english": "How much does it cost to join the library?",
-      "text": "Berapa biaya untuk menjadi anggota perpustakaan?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_2",
-      "english": "Can you assist me with reserving an item?",
-      "text": "Bisakah Anda membantu saya memesan koleksi perpustakaan?",
-      "notes": "'Memesan' (reserve) can also mean order; reviewer: check it reads as a library hold."
-    },
-    {
-      "id": "customer_general_3",
-      "english": "How can I pay for my fees?",
-      "text": "Bagaimana cara membayar biaya saya?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_4",
-      "english": "When is this item due back?",
-      "text": "Kapan koleksi ini harus dikembalikan?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_5",
-      "english": "Can I borrow this item?",
-      "text": "Bolehkah saya meminjam koleksi ini?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_6",
-      "english": "How long can I borrow items from the library?",
-      "text": "Berapa lama saya boleh meminjam koleksi perpustakaan?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_7",
-      "english": "Where can I return these items?",
-      "text": "Di mana saya bisa mengembalikan koleksi ini?",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_8",
-      "english": "Is there a justice of the peace available today?",
-      "text": "Apakah hari ini ada pejabat yang berwenang untuk melegalisasi dokumen dan menyaksikan tanda tangan?",
-      "notes": "English term: Justice of the Peace (JP). Translated by meaning; Indonesia has no direct equivalent."
-    },
-    {
-      "id": "customer_layout_1",
-      "english": "Where is the bathroom?",
-      "text": "Di mana kamar kecil?",
-      "notes": "Polite form; 'toilet' is also common."
-    },
-    {
-      "id": "customer_layout_2",
-      "english": "Where is the Indonesian section?",
-      "text": "Di mana bagian koleksi berbahasa Indonesia?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_3",
-      "english": "Are there any quiet spots to sit?",
-      "text": "Apakah ada tempat yang tenang untuk duduk?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_4",
-      "english": "Where is the children's section?",
-      "text": "Di mana bagian anak-anak?",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_5",
-      "english": "How do I get to Centrelink?",
-      "text": "Bagaimana cara pergi ke Centrelink?",
-      "notes": "Agency name kept in English. Reviewer: check the voice's pronunciation."
-    },
-    {
-      "id": "customer_layout_6",
-      "english": "How do I get to Council?",
-      "text": "Bagaimana cara pergi ke kantor dewan kota?",
-      "notes": "'Council' (Georges River Council) rendered as 'dewan kota' (city council office). Reviewer: 'balai kota' (town hall) may be more familiar."
-    },
-    {
-      "id": "customer_layout_7",
-      "english": "How do I get to the Seniors Centre?",
-      "text": "Bagaimana cara pergi ke pusat kegiatan lansia?",
-      "notes": "Seniors Centre. 'Lansia' (older people) is a normal word, read as a word, not letters."
-    },
-    {
-      "id": "customer_digital_1",
-      "english": "How can I connect to the wifi?",
-      "text": "Bagaimana cara terhubung ke wifi?",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_2",
-      "english": "Are there public computers available with an internet connection?",
-      "text": "Apakah ada komputer umum yang terhubung ke internet?",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_3",
-      "english": "I need help using a computer",
-      "text": "Saya perlu bantuan menggunakan komputer.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_4",
-      "english": "I need help using the internet.",
-      "text": "Saya perlu bantuan menggunakan internet.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_5",
-      "english": "Are there printers available?",
-      "text": "Apakah ada printer yang bisa digunakan?",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_6",
-      "english": "I need help using a printer.",
-      "text": "Saya perlu bantuan menggunakan printer.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_7",
-      "english": "Are there scanners available?",
-      "text": "Apakah ada scanner yang bisa digunakan?",
-      "notes": "'Scanner' is the everyday word; formal term is 'pemindai'."
-    },
-    {
-      "id": "customer_digital_8",
-      "english": "I need help using a scanner",
-      "text": "Saya perlu bantuan menggunakan scanner.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_9",
-      "english": "How much does printing cost?",
-      "text": "Berapa biaya mencetak?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_1",
-      "english": "Do you have Indonesian language magazines?",
-      "text": "Apakah ada majalah berbahasa Indonesia?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_2",
-      "english": "Do you have Indonesian language DVDs?",
-      "text": "Apakah ada DVD berbahasa Indonesia?",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_3",
-      "english": "Is there anyone here who can speak Indonesian?",
-      "text": "Apakah ada orang di sini yang bisa berbahasa Indonesia?",
-      "notes": ""
-    }
-  ],
-  "ui": [
-    {
-      "id": "ui_for_staff",
-      "english": "For Staff",
-      "text": "Untuk Staf",
-      "notes": ""
-    },
-    {
-      "id": "ui_for_customers",
-      "english": "For Customers",
-      "text": "Untuk Pengunjung",
-      "notes": "Literally 'for visitors'."
-    },
-    {
-      "id": "ui_click_for_options",
-      "english": "Click for options",
-      "text": "Klik untuk melihat pilihan",
-      "notes": "'Ketuk' (tap) may suit a touch screen better."
-    },
-    {
-      "id": "ui_map_prompt",
-      "english": "Click on me for a map",
-      "text": "Klik di sini untuk melihat peta",
-      "notes": ""
-    },
-    {
-      "id": "ui_language_name",
-      "english": "(the language name written in the language itself)",
-      "text": "Bahasa Indonesia",
-      "notes": ""
-    }
-  ]
+ "lang": "id-ID",
+ "name": "Indonesian",
+ "nativeName": "Bahasa Indonesia",
+ "phrases": [
+  {
+   "id": "staff_general_1",
+   "english": "Please follow me.",
+   "text": "Silakan ikuti saya.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_5",
+   "english": "Please wait one moment",
+   "text": "Mohon tunggu sebentar.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "staff_general_6",
+   "english": "I understand.",
+   "text": "Saya mengerti.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_7",
+   "english": "Thank you.",
+   "text": "Terima kasih.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_8",
+   "english": "You are welcome.",
+   "text": "Sama-sama.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_1",
+   "english": "Please show me your library card",
+   "text": "Mohon tunjukkan kartu perpustakaan Anda.",
+   "notes": "'Anda' used throughout: neutral and standard in service settings. 'Bapak/Ibu' is warmer but forces a gender choice. English source lacks a full stop."
+  },
+  {
+   "id": "staff_transactional_2",
+   "english": "Would you like to create a library card? It is free of charge.",
+   "text": "Apakah Anda ingin membuat kartu perpustakaan? Tidak dipungut biaya.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_3",
+   "english": "Would you like to borrow these items?",
+   "text": "Apakah Anda ingin meminjam koleksi ini?",
+   "notes": "'Koleksi' is the usual Indonesian library word for items; 'barang' would sound like goods."
+  },
+  {
+   "id": "staff_transactional_4",
+   "english": "Would you like to return these items?",
+   "text": "Apakah Anda ingin mengembalikan koleksi ini?",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_5",
+   "english": "The due date is listed on the library receipt.",
+   "text": "Batas tanggal pengembalian tercantum pada struk perpustakaan.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_6",
+   "english": "There is a fee for late and lost items.",
+   "text": "Ada biaya untuk koleksi yang terlambat dikembalikan atau hilang.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_7",
+   "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+   "text": "Kartu perpustakaan Anda sudah tidak berlaku. Boleh saya lihat kartu identitas berfoto Anda untuk memastikan data Anda?",
+   "notes": "English source ends with a full stop; translated as a question."
+  },
+  {
+   "id": "staff_transactional_8",
+   "english": "Please show me ID with your NSW address on it. If you don't have one, please show two other forms of ID.",
+   "text": "Silakan tunjukkan kartu identitas yang mencantumkan alamat Anda di New South Wales. Jika tidak ada, silakan tunjukkan dua dokumen identitas lain.",
+   "notes": "Reworded 22 Dec 2026 to match the library FAQ: ID with an NSW address, or two other forms of ID."
+  },
+  {
+   "id": "staff_digital_1",
+   "english": "Would you like to use the internet?",
+   "text": "Apakah Anda ingin menggunakan internet?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_2",
+   "english": "Do you need help using the internet?",
+   "text": "Apakah Anda perlu bantuan menggunakan internet?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_3",
+   "english": "Would you like to use the printer?",
+   "text": "Apakah Anda ingin menggunakan printer?",
+   "notes": "'Printer' is the everyday word; formal term is 'pencetak'."
+  },
+  {
+   "id": "staff_digital_4",
+   "english": "Do you need help using the printer?",
+   "text": "Apakah Anda perlu bantuan menggunakan printer?",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_5",
+   "english": "How many copies do you need?",
+   "text": "Berapa salinan yang Anda perlukan?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_1",
+   "english": "How do I renew my borrowed items?",
+   "text": "Bagaimana cara memperpanjang pinjaman saya?",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_1",
+   "english": "I do not have a library card.",
+   "text": "Saya tidak punya kartu perpustakaan.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_2",
+   "english": "I would like to sign up for a library card.",
+   "text": "Saya ingin mendaftar untuk mendapatkan kartu perpustakaan.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_3",
+   "english": "How much does it cost to join the library?",
+   "text": "Berapa biaya untuk menjadi anggota perpustakaan?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_2",
+   "english": "Can you assist me with reserving an item?",
+   "text": "Bisakah Anda membantu saya memesan koleksi perpustakaan?",
+   "notes": "'Memesan' (reserve) can also mean order; reviewer: check it reads as a library hold."
+  },
+  {
+   "id": "customer_general_3",
+   "english": "How can I pay for my fees?",
+   "text": "Bagaimana cara membayar biaya saya?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_4",
+   "english": "When is this item due back?",
+   "text": "Kapan koleksi ini harus dikembalikan?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_5",
+   "english": "Can I borrow this item?",
+   "text": "Bolehkah saya meminjam koleksi ini?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_6",
+   "english": "How long can I borrow items from the library?",
+   "text": "Berapa lama saya boleh meminjam koleksi perpustakaan?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_7",
+   "english": "Where can I return these items?",
+   "text": "Di mana saya bisa mengembalikan koleksi ini?",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_8",
+   "english": "Is there a justice of the peace available today?",
+   "text": "Apakah hari ini ada pejabat yang berwenang untuk melegalisasi dokumen dan menyaksikan tanda tangan?",
+   "notes": "English term: Justice of the Peace (JP). Translated by meaning; Indonesia has no direct equivalent."
+  },
+  {
+   "id": "customer_layout_1",
+   "english": "Where is the bathroom?",
+   "text": "Di mana kamar kecil?",
+   "notes": "Polite form; 'toilet' is also common."
+  },
+  {
+   "id": "customer_layout_2",
+   "english": "Where is the Indonesian section?",
+   "text": "Di mana bagian koleksi berbahasa Indonesia?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_3",
+   "english": "Are there any quiet spots to sit?",
+   "text": "Apakah ada tempat yang tenang untuk duduk?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_4",
+   "english": "Where is the children's section?",
+   "text": "Di mana bagian anak-anak?",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_5",
+   "english": "How do I get to Centrelink?",
+   "text": "Bagaimana cara pergi ke Centrelink?",
+   "notes": "Agency name kept in English. Reviewer: check the voice's pronunciation."
+  },
+  {
+   "id": "customer_layout_6",
+   "english": "How do I get to Council?",
+   "text": "Bagaimana cara pergi ke kantor dewan kota?",
+   "notes": "'Council' (Georges River Council) rendered as 'dewan kota' (city council office). Reviewer: 'balai kota' (town hall) may be more familiar."
+  },
+  {
+   "id": "customer_layout_7",
+   "english": "How do I get to the Seniors Centre?",
+   "text": "Bagaimana cara pergi ke pusat kegiatan lansia?",
+   "notes": "Seniors Centre. 'Lansia' (older people) is a normal word, read as a word, not letters."
+  },
+  {
+   "id": "customer_digital_1",
+   "english": "How can I connect to the wifi?",
+   "text": "Bagaimana cara terhubung ke wifi?",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_2",
+   "english": "Are there public computers available with an internet connection?",
+   "text": "Apakah ada komputer umum yang terhubung ke internet?",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_3",
+   "english": "I need help using a computer",
+   "text": "Saya perlu bantuan menggunakan komputer.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_4",
+   "english": "I need help using the internet.",
+   "text": "Saya perlu bantuan menggunakan internet.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_5",
+   "english": "Are there printers available?",
+   "text": "Apakah ada printer yang bisa digunakan?",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_6",
+   "english": "I need help using a printer.",
+   "text": "Saya perlu bantuan menggunakan printer.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_7",
+   "english": "Are there scanners available?",
+   "text": "Apakah ada scanner yang bisa digunakan?",
+   "notes": "'Scanner' is the everyday word; formal term is 'pemindai'."
+  },
+  {
+   "id": "customer_digital_8",
+   "english": "I need help using a scanner",
+   "text": "Saya perlu bantuan menggunakan scanner.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_9",
+   "english": "How much does printing cost?",
+   "text": "Berapa biaya mencetak?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_1",
+   "english": "Do you have Indonesian language magazines?",
+   "text": "Apakah ada majalah berbahasa Indonesia?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_2",
+   "english": "Do you have Indonesian language DVDs?",
+   "text": "Apakah ada DVD berbahasa Indonesia?",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_3",
+   "english": "Is there anyone here who can speak Indonesian?",
+   "text": "Apakah ada orang di sini yang bisa berbahasa Indonesia?",
+   "notes": ""
+  }
+ ],
+ "ui": [
+  {
+   "id": "ui_for_staff",
+   "english": "For Staff",
+   "text": "Untuk Staf",
+   "notes": ""
+  },
+  {
+   "id": "ui_for_customers",
+   "english": "For Customers",
+   "text": "Untuk Pengunjung",
+   "notes": "Literally 'for visitors'."
+  },
+  {
+   "id": "ui_click_for_options",
+   "english": "Click for options",
+   "text": "Klik untuk melihat pilihan",
+   "notes": "'Ketuk' (tap) may suit a touch screen better."
+  },
+  {
+   "id": "ui_map_prompt",
+   "english": "Click on me for a map",
+   "text": "Klik di sini untuk melihat peta",
+   "notes": ""
+  },
+  {
+   "id": "ui_language_name",
+   "english": "(the language name written in the language itself)",
+   "text": "Bahasa Indonesia",
+   "notes": ""
+  }
+ ]
 }

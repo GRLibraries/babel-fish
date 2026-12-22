@@ -1,351 +1,351 @@
 {
-  "lang": "zh-CN",
-  "name": "Mandarin",
-  "nativeName": "普通话",
-  "phrases": [
-    {
-      "id": "staff_general_1",
-      "english": "Please follow me.",
-      "text": "请跟我来。",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_2",
-      "english": "Do you prefer to speak Mandarin or Cantonese?",
-      "text": "您习惯说普通话还是粤语？",
-      "notes": "Changed from 您更喜欢说普通话还是粤语？ (\"which do you like more\") to 习惯说 (\"which are you used to speaking\"), which sounds more natural at a service desk."
-    },
-    {
-      "id": "staff_general_3",
-      "english": "I speak Mandarin.",
-      "text": "我会说普通话。",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_4",
-      "english": "I speak Cantonese.",
-      "text": "我会说粤语。",
-      "notes": "Kept 粤语. Some Sydney customers say 广东话; either is understood."
-    },
-    {
-      "id": "staff_general_5",
-      "english": "Please wait one moment",
-      "text": "请稍等片刻。",
-      "notes": "English has no closing full stop (minor)."
-    },
-    {
-      "id": "staff_general_6",
-      "english": "I understand.",
-      "text": "我明白了。",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_7",
-      "english": "Thank you.",
-      "text": "谢谢您。",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_8",
-      "english": "You are welcome.",
-      "text": "不客气。",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_1",
-      "english": "Please show me your library card",
-      "text": "请出示您的借书证。",
-      "notes": "Added missing full-width full stop. English has no closing full stop (minor)."
-    },
-    {
-      "id": "staff_transactional_2",
-      "english": "Would you like to create a library card? It is free of charge.",
-      "text": "您想办一张借书证吗？办证是免费的。",
-      "notes": "Changed 这是免费的 to 办证是免费的 so it is clear the card itself is free."
-    },
-    {
-      "id": "staff_transactional_3",
-      "english": "Would you like to borrow these items?",
-      "text": "您要借这些吗？",
-      "notes": "Changed from 您想借阅这些物品吗？ 物品 (\"goods/articles\") sounds stiff and shop-like when spoken; 这些 alone is natural with the items on the desk."
-    },
-    {
-      "id": "staff_transactional_4",
-      "english": "Would you like to return these items?",
-      "text": "您要还这些吗？",
-      "notes": "Changed from 您想归还这些物品吗？ for the same reason as the borrow line."
-    },
-    {
-      "id": "staff_transactional_5",
-      "english": "The due date is listed on the library receipt.",
-      "text": "归还日期印在借阅收据上。",
-      "notes": "Changed from 还书日期在图书馆收据上列明。 还书 means books only (items include DVDs etc.) and 列明 is formal written style; 印在 (\"is printed on\") reads aloud more naturally."
-    },
-    {
-      "id": "staff_transactional_6",
-      "english": "There is a fee for late and lost items.",
-      "text": "逾期或遗失的物品需要支付费用。",
-      "notes": "Fixed a Traditional character in live text (費 to 费) and smoothed grammar (added 的, 需 to 需要)."
-    },
-    {
-      "id": "staff_transactional_7",
-      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
-      "text": "您的借书证已过期。请出示带照片的身份证件，以便我核实您的信息。",
-      "notes": "Minor: removed the doubled 您的带照片的 and used 身份证件 / 核实, which are the usual terms for checking ID. English second sentence is a question but ends with a full stop (minor)."
-    },
-    {
-      "id": "staff_transactional_8",
-      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
-      "text": "请出示带照片的身份证件，以便核实信息。如果没有带照片的身份证件，需要提供护照，以及银行对账单或电话账单的复印件。",
-      "notes": "Changed 银行账单 to 银行对账单 (the correct term for \"bank statement\"); used 身份证件 to match the line above; added 提供 for grammar. English looks inconsistent: a passport is itself photo ID, so \"If no photo ID, a passport plus...\" is confusing. Staff may mean another document (e.g. birth certificate or Medicare card). Translated as written; please check the English."
-    },
-    {
-      "id": "staff_digital_1",
-      "english": "Would you like to use the internet?",
-      "text": "您想上网吗？",
-      "notes": "Changed from 您想使用互联网吗？ 上网 is how people actually say \"use the internet\"."
-    },
-    {
-      "id": "staff_digital_2",
-      "english": "Do you need help using the internet?",
-      "text": "您上网需要帮忙吗？",
-      "notes": "Changed from 您需要使用互联网的帮助吗？ which is a word-for-word calque and sounds unnatural."
-    },
-    {
-      "id": "staff_digital_3",
-      "english": "Would you like to use the printer?",
-      "text": "您想使用打印机吗？",
-      "notes": ""
-    },
-    {
-      "id": "staff_digital_4",
-      "english": "Do you need help using the printer?",
-      "text": "您使用打印机需要帮忙吗？",
-      "notes": "Changed from 您需要使用打印机使用方面的帮助吗？ which repeats 使用 and is ungrammatical."
-    },
-    {
-      "id": "staff_digital_5",
-      "english": "How many copies do you need?",
-      "text": "您需要印多少份？",
-      "notes": "Added 印 (\"print\") so the question is clear when heard on its own."
-    },
-    {
-      "id": "customer_general_1",
-      "english": "How do I renew my borrowed items?",
-      "text": "我借的东西怎么续借？",
-      "notes": "Changed from 我如何续借我的借阅物品？ which is stiff written style; this is how a customer would ask."
-    },
-    {
-      "id": "customer_transactional_1",
-      "english": "I do not have a library card.",
-      "text": "我没有借书证。",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_2",
-      "english": "I would like to sign up for a library card.",
-      "text": "我想办一张借书证。",
-      "notes": "Minor: 办理 to 办, more natural in speech."
-    },
-    {
-      "id": "customer_transactional_3",
-      "english": "How much does it cost to join the library?",
-      "text": "办借书证需要多少钱？",
-      "notes": "Changed from 加入图书馆需要多少钱？ \"Joining the library\" is expressed in Chinese as getting a library card; 加入图书馆 sounds like joining an organisation. Alternative: 成为图书馆会员需要多少钱？"
-    },
-    {
-      "id": "customer_general_2",
-      "english": "Can you assist me with reserving an item?",
-      "text": "您可以帮我预约借阅吗？",
-      "notes": "Changed 预订物品 to 预约借阅. Chinese libraries use 预约 for reserving/holds; 预订 sounds like booking a hotel or ordering goods."
-    },
-    {
-      "id": "customer_general_3",
-      "english": "How can I pay for my fees?",
-      "text": "我怎么缴费？",
-      "notes": "Fixed a Traditional character in live text (費) and simplified the wording."
-    },
-    {
-      "id": "customer_general_4",
-      "english": "When is this item due back?",
-      "text": "这个什么时候需要归还？",
-      "notes": "Changed from 这个物品什么时候到期归还？ to drop stiff 物品 and the doubled 到期归还."
-    },
-    {
-      "id": "customer_general_5",
-      "english": "Can I borrow this item?",
-      "text": "我可以借这个吗？",
-      "notes": "Changed from 我可以借阅这个物品吗？ for natural spoken word order and to drop 物品."
-    },
-    {
-      "id": "customer_general_6",
-      "english": "How long can I borrow items from the library?",
-      "text": "在图书馆借东西可以借多久？",
-      "notes": "Changed from 我可以在图书馆借阅物品多久？ which has awkward word order."
-    },
-    {
-      "id": "customer_general_7",
-      "english": "Where can I return these items?",
-      "text": "我可以在哪里归还这些东西？",
-      "notes": "Changed 物品 to 东西 for a natural customer voice."
-    },
-    {
-      "id": "customer_general_8",
-      "english": "Is there a justice of the peace available today?",
-      "text": "今天有太平绅士值班吗？",
-      "notes": "Changed 今天有太平绅士吗？ to add 值班 (\"on duty\"), which matches \"available today\". 太平绅士 is the term used by Sydney Chinese media and JP services; a mainland-only speaker may not know it. Reviewer: consider whether to add a gloss such as 可以帮忙见证文件的太平绅士."
-    },
-    {
-      "id": "customer_layout_1",
-      "english": "Where is the bathroom?",
-      "text": "洗手间在哪里？",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_2",
-      "english": "Where is the Chinese section?",
-      "text": "中文区在哪里？",
-      "notes": "Kept. Alternative: 中文图书区在哪里？"
-    },
-    {
-      "id": "customer_layout_3",
-      "english": "Are there any quiet spots to sit?",
-      "text": "有安静的地方可以坐吗？",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_4",
-      "english": "Where is the children's section?",
-      "text": "儿童区在哪里？",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_5",
-      "english": "How do I get to Centrelink?",
-      "text": "我怎么去Centrelink？",
-      "notes": "Centrelink kept in Latin letters. Gloss for reviewers: 澳大利亚政府福利机构 (Sydney Chinese often call it 福利署 or 社会福利部). Check how the TTS voice pronounces Centrelink."
-    },
-    {
-      "id": "customer_layout_6",
-      "english": "How do I get to Council?",
-      "text": "我怎么去市政府？",
-      "notes": "Changed 市政厅 (\"town hall\") to 市政府, the usual Sydney Chinese term for a local council. Could be made specific as 乔治河市政府 (Georges River Council). Reviewer: confirm the community term."
-    },
-    {
-      "id": "customer_layout_7",
-      "english": "How do I get to the Seniors Centre?",
-      "text": "我怎么去老年活动中心？",
-      "notes": "Kept. Sydney community signage often says 长者中心; either is understood."
-    },
-    {
-      "id": "customer_digital_1",
-      "english": "How can I connect to the wifi?",
-      "text": "我怎么连接无线网络？",
-      "notes": "Kept. Many speakers just say Wi-Fi; 无线网络 is safer for the TTS voice."
-    },
-    {
-      "id": "customer_digital_2",
-      "english": "Are there public computers available with an internet connection?",
-      "text": "有可以上网的公共电脑吗？",
-      "notes": "Fixed Traditional characters in live text (電腦嗎) and changed 连接互联网 to 上网 for natural speech."
-    },
-    {
-      "id": "customer_digital_3",
-      "english": "I need help using a computer",
-      "text": "我用电脑需要帮忙。",
-      "notes": "Changed from 我需要电脑使用方面的帮助。 which is a stiff calque. English has no closing full stop (minor)."
-    },
-    {
-      "id": "customer_digital_4",
-      "english": "I need help using the internet.",
-      "text": "我上网需要帮忙。",
-      "notes": "Changed from 我需要互联网使用方面的帮助。 (stiff calque)."
-    },
-    {
-      "id": "customer_digital_5",
-      "english": "Are there printers available?",
-      "text": "有打印机可以用吗？",
-      "notes": "Added 可以用 to carry \"available\"."
-    },
-    {
-      "id": "customer_digital_6",
-      "english": "I need help using a printer.",
-      "text": "我用打印机需要帮忙。",
-      "notes": "Changed from 我需要打印机使用方面的帮助。 (stiff calque)."
-    },
-    {
-      "id": "customer_digital_7",
-      "english": "Are there scanners available?",
-      "text": "有扫描仪可以用吗？",
-      "notes": "Added 可以用 to carry \"available\", matching the printer line."
-    },
-    {
-      "id": "customer_digital_8",
-      "english": "I need help using a scanner",
-      "text": "我用扫描仪需要帮忙。",
-      "notes": "Changed from 我需要扫描仪使用方面的帮助。 (stiff calque). English has no closing full stop (minor)."
-    },
-    {
-      "id": "customer_digital_9",
-      "english": "How much does printing cost?",
-      "text": "打印要多少钱？",
-      "notes": "Fixed a Traditional character in live text (費) and made it conversational."
-    },
-    {
-      "id": "customer_language_1",
-      "english": "Do you have Chinese language magazines?",
-      "text": "你们有中文杂志吗？",
-      "notes": "Live text was in Traditional characters (你們…雜誌嗎); converted to Simplified."
-    },
-    {
-      "id": "customer_language_2",
-      "english": "Do you have Chinese language DVDs?",
-      "text": "你们有中文DVD吗？",
-      "notes": "Live text was in Traditional characters (你們…嗎); converted to Simplified. DVD kept in Latin letters; alternative 中文影碟."
-    },
-    {
-      "id": "customer_language_3",
-      "english": "Is there anyone here who can speak Mandarin?",
-      "text": "这里有人会说普通话吗？",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_4",
-      "english": "Is there anyone here who can speak Cantonese?",
-      "text": "这里有人会说粤语吗？",
-      "notes": "Alternative: 广东话."
-    }
-  ],
-  "ui": [
-    {
-      "id": "ui_for_staff",
-      "english": "For Staff",
-      "text": "工作人员用语",
-      "notes": "Literally \"staff phrases\". Alternative: 工作人员."
-    },
-    {
-      "id": "ui_for_customers",
-      "english": "For Customers",
-      "text": "读者用语",
-      "notes": "Chinese libraries call customers 读者 (\"readers\"); 顾客 sounds like a shop. Alternative: 顾客用语."
-    },
-    {
-      "id": "ui_click_for_options",
-      "english": "Click for options",
-      "text": "点击查看选项",
-      "notes": ""
-    },
-    {
-      "id": "ui_map_prompt",
-      "english": "Click on me for a map",
-      "text": "点我查看地图",
-      "notes": ""
-    },
-    {
-      "id": "ui_language_name",
-      "english": "(the language name written in the language itself)",
-      "text": "普通话",
-      "notes": ""
-    }
-  ]
+ "lang": "zh-CN",
+ "name": "Mandarin",
+ "nativeName": "普通话",
+ "phrases": [
+  {
+   "id": "staff_general_1",
+   "english": "Please follow me.",
+   "text": "请跟我来。",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_2",
+   "english": "Do you prefer to speak Mandarin or Cantonese?",
+   "text": "您习惯说普通话还是粤语？",
+   "notes": "Changed from 您更喜欢说普通话还是粤语？ (\"which do you like more\") to 习惯说 (\"which are you used to speaking\"), which sounds more natural at a service desk."
+  },
+  {
+   "id": "staff_general_3",
+   "english": "I speak Mandarin.",
+   "text": "我会说普通话。",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_4",
+   "english": "I speak Cantonese.",
+   "text": "我会说粤语。",
+   "notes": "Kept 粤语. Some Sydney customers say 广东话; either is understood."
+  },
+  {
+   "id": "staff_general_5",
+   "english": "Please wait one moment",
+   "text": "请稍等片刻。",
+   "notes": "English has no closing full stop (minor)."
+  },
+  {
+   "id": "staff_general_6",
+   "english": "I understand.",
+   "text": "我明白了。",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_7",
+   "english": "Thank you.",
+   "text": "谢谢您。",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_8",
+   "english": "You are welcome.",
+   "text": "不客气。",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_1",
+   "english": "Please show me your library card",
+   "text": "请出示您的借书证。",
+   "notes": "Added missing full-width full stop. English has no closing full stop (minor)."
+  },
+  {
+   "id": "staff_transactional_2",
+   "english": "Would you like to create a library card? It is free of charge.",
+   "text": "您想办一张借书证吗？办证是免费的。",
+   "notes": "Changed 这是免费的 to 办证是免费的 so it is clear the card itself is free."
+  },
+  {
+   "id": "staff_transactional_3",
+   "english": "Would you like to borrow these items?",
+   "text": "您要借这些吗？",
+   "notes": "Changed from 您想借阅这些物品吗？ 物品 (\"goods/articles\") sounds stiff and shop-like when spoken; 这些 alone is natural with the items on the desk."
+  },
+  {
+   "id": "staff_transactional_4",
+   "english": "Would you like to return these items?",
+   "text": "您要还这些吗？",
+   "notes": "Changed from 您想归还这些物品吗？ for the same reason as the borrow line."
+  },
+  {
+   "id": "staff_transactional_5",
+   "english": "The due date is listed on the library receipt.",
+   "text": "归还日期印在借阅收据上。",
+   "notes": "Changed from 还书日期在图书馆收据上列明。 还书 means books only (items include DVDs etc.) and 列明 is formal written style; 印在 (\"is printed on\") reads aloud more naturally."
+  },
+  {
+   "id": "staff_transactional_6",
+   "english": "There is a fee for late and lost items.",
+   "text": "逾期或遗失的物品需要支付费用。",
+   "notes": "Fixed a Traditional character in live text (費 to 费) and smoothed grammar (added 的, 需 to 需要)."
+  },
+  {
+   "id": "staff_transactional_7",
+   "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+   "text": "您的借书证已过期。请出示带照片的身份证件，以便我核实您的信息。",
+   "notes": "Minor: removed the doubled 您的带照片的 and used 身份证件 / 核实, which are the usual terms for checking ID. English second sentence is a question but ends with a full stop (minor)."
+  },
+  {
+   "id": "staff_transactional_8",
+   "english": "Please show me ID with your NSW address on it. If you don't have one, please show two other forms of ID.",
+   "text": "请出示有您新州地址的身份证件。如果没有，请出示另外两种身份证明。",
+   "notes": "Reworded 22 Dec 2026 to match the library FAQ: ID with an NSW address, or two other forms of ID."
+  },
+  {
+   "id": "staff_digital_1",
+   "english": "Would you like to use the internet?",
+   "text": "您想上网吗？",
+   "notes": "Changed from 您想使用互联网吗？ 上网 is how people actually say \"use the internet\"."
+  },
+  {
+   "id": "staff_digital_2",
+   "english": "Do you need help using the internet?",
+   "text": "您上网需要帮忙吗？",
+   "notes": "Changed from 您需要使用互联网的帮助吗？ which is a word-for-word calque and sounds unnatural."
+  },
+  {
+   "id": "staff_digital_3",
+   "english": "Would you like to use the printer?",
+   "text": "您想使用打印机吗？",
+   "notes": ""
+  },
+  {
+   "id": "staff_digital_4",
+   "english": "Do you need help using the printer?",
+   "text": "您使用打印机需要帮忙吗？",
+   "notes": "Changed from 您需要使用打印机使用方面的帮助吗？ which repeats 使用 and is ungrammatical."
+  },
+  {
+   "id": "staff_digital_5",
+   "english": "How many copies do you need?",
+   "text": "您需要印多少份？",
+   "notes": "Added 印 (\"print\") so the question is clear when heard on its own."
+  },
+  {
+   "id": "customer_general_1",
+   "english": "How do I renew my borrowed items?",
+   "text": "我借的东西怎么续借？",
+   "notes": "Changed from 我如何续借我的借阅物品？ which is stiff written style; this is how a customer would ask."
+  },
+  {
+   "id": "customer_transactional_1",
+   "english": "I do not have a library card.",
+   "text": "我没有借书证。",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_2",
+   "english": "I would like to sign up for a library card.",
+   "text": "我想办一张借书证。",
+   "notes": "Minor: 办理 to 办, more natural in speech."
+  },
+  {
+   "id": "customer_transactional_3",
+   "english": "How much does it cost to join the library?",
+   "text": "办借书证需要多少钱？",
+   "notes": "Changed from 加入图书馆需要多少钱？ \"Joining the library\" is expressed in Chinese as getting a library card; 加入图书馆 sounds like joining an organisation. Alternative: 成为图书馆会员需要多少钱？"
+  },
+  {
+   "id": "customer_general_2",
+   "english": "Can you assist me with reserving an item?",
+   "text": "您可以帮我预约借阅吗？",
+   "notes": "Changed 预订物品 to 预约借阅. Chinese libraries use 预约 for reserving/holds; 预订 sounds like booking a hotel or ordering goods."
+  },
+  {
+   "id": "customer_general_3",
+   "english": "How can I pay for my fees?",
+   "text": "我怎么缴费？",
+   "notes": "Fixed a Traditional character in live text (費) and simplified the wording."
+  },
+  {
+   "id": "customer_general_4",
+   "english": "When is this item due back?",
+   "text": "这个什么时候需要归还？",
+   "notes": "Changed from 这个物品什么时候到期归还？ to drop stiff 物品 and the doubled 到期归还."
+  },
+  {
+   "id": "customer_general_5",
+   "english": "Can I borrow this item?",
+   "text": "我可以借这个吗？",
+   "notes": "Changed from 我可以借阅这个物品吗？ for natural spoken word order and to drop 物品."
+  },
+  {
+   "id": "customer_general_6",
+   "english": "How long can I borrow items from the library?",
+   "text": "在图书馆借东西可以借多久？",
+   "notes": "Changed from 我可以在图书馆借阅物品多久？ which has awkward word order."
+  },
+  {
+   "id": "customer_general_7",
+   "english": "Where can I return these items?",
+   "text": "我可以在哪里归还这些东西？",
+   "notes": "Changed 物品 to 东西 for a natural customer voice."
+  },
+  {
+   "id": "customer_general_8",
+   "english": "Is there a justice of the peace available today?",
+   "text": "今天有太平绅士值班吗？",
+   "notes": "Changed 今天有太平绅士吗？ to add 值班 (\"on duty\"), which matches \"available today\". 太平绅士 is the term used by Sydney Chinese media and JP services; a mainland-only speaker may not know it. Reviewer: consider whether to add a gloss such as 可以帮忙见证文件的太平绅士."
+  },
+  {
+   "id": "customer_layout_1",
+   "english": "Where is the bathroom?",
+   "text": "洗手间在哪里？",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_2",
+   "english": "Where is the Chinese section?",
+   "text": "中文区在哪里？",
+   "notes": "Kept. Alternative: 中文图书区在哪里？"
+  },
+  {
+   "id": "customer_layout_3",
+   "english": "Are there any quiet spots to sit?",
+   "text": "有安静的地方可以坐吗？",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_4",
+   "english": "Where is the children's section?",
+   "text": "儿童区在哪里？",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_5",
+   "english": "How do I get to Centrelink?",
+   "text": "我怎么去Centrelink？",
+   "notes": "Centrelink kept in Latin letters. Gloss for reviewers: 澳大利亚政府福利机构 (Sydney Chinese often call it 福利署 or 社会福利部). Check how the TTS voice pronounces Centrelink."
+  },
+  {
+   "id": "customer_layout_6",
+   "english": "How do I get to Council?",
+   "text": "我怎么去市政府？",
+   "notes": "Changed 市政厅 (\"town hall\") to 市政府, the usual Sydney Chinese term for a local council. Could be made specific as 乔治河市政府 (Georges River Council). Reviewer: confirm the community term."
+  },
+  {
+   "id": "customer_layout_7",
+   "english": "How do I get to the Seniors Centre?",
+   "text": "我怎么去老年活动中心？",
+   "notes": "Kept. Sydney community signage often says 长者中心; either is understood."
+  },
+  {
+   "id": "customer_digital_1",
+   "english": "How can I connect to the wifi?",
+   "text": "我怎么连接无线网络？",
+   "notes": "Kept. Many speakers just say Wi-Fi; 无线网络 is safer for the TTS voice."
+  },
+  {
+   "id": "customer_digital_2",
+   "english": "Are there public computers available with an internet connection?",
+   "text": "有可以上网的公共电脑吗？",
+   "notes": "Fixed Traditional characters in live text (電腦嗎) and changed 连接互联网 to 上网 for natural speech."
+  },
+  {
+   "id": "customer_digital_3",
+   "english": "I need help using a computer",
+   "text": "我用电脑需要帮忙。",
+   "notes": "Changed from 我需要电脑使用方面的帮助。 which is a stiff calque. English has no closing full stop (minor)."
+  },
+  {
+   "id": "customer_digital_4",
+   "english": "I need help using the internet.",
+   "text": "我上网需要帮忙。",
+   "notes": "Changed from 我需要互联网使用方面的帮助。 (stiff calque)."
+  },
+  {
+   "id": "customer_digital_5",
+   "english": "Are there printers available?",
+   "text": "有打印机可以用吗？",
+   "notes": "Added 可以用 to carry \"available\"."
+  },
+  {
+   "id": "customer_digital_6",
+   "english": "I need help using a printer.",
+   "text": "我用打印机需要帮忙。",
+   "notes": "Changed from 我需要打印机使用方面的帮助。 (stiff calque)."
+  },
+  {
+   "id": "customer_digital_7",
+   "english": "Are there scanners available?",
+   "text": "有扫描仪可以用吗？",
+   "notes": "Added 可以用 to carry \"available\", matching the printer line."
+  },
+  {
+   "id": "customer_digital_8",
+   "english": "I need help using a scanner",
+   "text": "我用扫描仪需要帮忙。",
+   "notes": "Changed from 我需要扫描仪使用方面的帮助。 (stiff calque). English has no closing full stop (minor)."
+  },
+  {
+   "id": "customer_digital_9",
+   "english": "How much does printing cost?",
+   "text": "打印要多少钱？",
+   "notes": "Fixed a Traditional character in live text (費) and made it conversational."
+  },
+  {
+   "id": "customer_language_1",
+   "english": "Do you have Chinese language magazines?",
+   "text": "你们有中文杂志吗？",
+   "notes": "Live text was in Traditional characters (你們…雜誌嗎); converted to Simplified."
+  },
+  {
+   "id": "customer_language_2",
+   "english": "Do you have Chinese language DVDs?",
+   "text": "你们有中文DVD吗？",
+   "notes": "Live text was in Traditional characters (你們…嗎); converted to Simplified. DVD kept in Latin letters; alternative 中文影碟."
+  },
+  {
+   "id": "customer_language_3",
+   "english": "Is there anyone here who can speak Mandarin?",
+   "text": "这里有人会说普通话吗？",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_4",
+   "english": "Is there anyone here who can speak Cantonese?",
+   "text": "这里有人会说粤语吗？",
+   "notes": "Alternative: 广东话."
+  }
+ ],
+ "ui": [
+  {
+   "id": "ui_for_staff",
+   "english": "For Staff",
+   "text": "工作人员用语",
+   "notes": "Literally \"staff phrases\". Alternative: 工作人员."
+  },
+  {
+   "id": "ui_for_customers",
+   "english": "For Customers",
+   "text": "读者用语",
+   "notes": "Chinese libraries call customers 读者 (\"readers\"); 顾客 sounds like a shop. Alternative: 顾客用语."
+  },
+  {
+   "id": "ui_click_for_options",
+   "english": "Click for options",
+   "text": "点击查看选项",
+   "notes": ""
+  },
+  {
+   "id": "ui_map_prompt",
+   "english": "Click on me for a map",
+   "text": "点我查看地图",
+   "notes": ""
+  },
+  {
+   "id": "ui_language_name",
+   "english": "(the language name written in the language itself)",
+   "text": "普通话",
+   "notes": ""
+  }
+ ]
 }

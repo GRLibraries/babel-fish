@@ -1,327 +1,327 @@
 {
-  "lang": "ar-SA",
-  "name": "Arabic",
-  "nativeName": "العربية",
-  "phrases": [
-    {
-      "id": "staff_general_1",
-      "english": "Please follow me.",
-      "text": "يُرجى اتّباعي.",
-      "notes": "Impersonal 'please' (يُرجى) keeps it gender-neutral."
-    },
-    {
-      "id": "staff_general_5",
-      "english": "Please wait one moment",
-      "text": "يُرجى الانتظار لحظة واحدة.",
-      "notes": ""
-    },
-    {
-      "id": "staff_general_6",
-      "english": "I understand.",
-      "text": "فهمتُ.",
-      "notes": "Alternative: أنا أفهم."
-    },
-    {
-      "id": "staff_general_7",
-      "english": "Thank you.",
-      "text": "شكرًا جزيلًا.",
-      "notes": "Gender-neutral (avoids شكرًا لكَ/لكِ)."
-    },
-    {
-      "id": "staff_general_8",
-      "english": "You are welcome.",
-      "text": "عفوًا.",
-      "notes": "Alternative: على الرحب والسعة."
-    },
-    {
-      "id": "staff_transactional_1",
-      "english": "Please show me your library card",
-      "text": "يُرجى إبراز بطاقة المكتبة.",
-      "notes": "Possessive 'your' dropped to stay gender-neutral; meaning unchanged in context. English source lacks a full stop."
-    },
-    {
-      "id": "staff_transactional_2",
-      "english": "Would you like to create a library card? It is free of charge.",
-      "text": "هل ترغب في إصدار بطاقة مكتبة؟ البطاقة مجانية.",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_transactional_3",
-      "english": "Would you like to borrow these items?",
-      "text": "هل ترغب في استعارة هذه المواد؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant. 'مواد' = library items."
-    },
-    {
-      "id": "staff_transactional_4",
-      "english": "Would you like to return these items?",
-      "text": "هل ترغب في إرجاع هذه المواد؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_transactional_5",
-      "english": "The due date is listed on the library receipt.",
-      "text": "تاريخ الإرجاع مذكور في إيصال المكتبة.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_6",
-      "english": "There is a fee for late and lost items.",
-      "text": "توجد رسوم على المواد المتأخرة والمفقودة.",
-      "notes": ""
-    },
-    {
-      "id": "staff_transactional_7",
-      "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
-      "text": "انتهت صلاحية بطاقة المكتبة. هل يمكنني من فضلك رؤية وثيقة هوية تحمل صورة، لكي أتأكد من البيانات؟",
-      "notes": "Worded without 'your' to stay gender-neutral. English source ends the request with a full stop instead of a question mark; translated as a question."
-    },
-    {
-      "id": "staff_transactional_8",
-      "english": "May I see your photo ID to confirm details? If no photo ID, a passport plus a bank statement or phone bill copy is needed.",
-      "text": "هل يمكنني رؤية وثيقة هوية تحمل صورة لتأكيد البيانات؟ في حال عدم وجود هوية تحمل صورة، يلزم تقديم جواز سفر مع نسخة من كشف حساب مصرفي أو فاتورة هاتف.",
-      "notes": "English source is unclear: a passport is itself photo ID, so 'If no photo ID, a passport plus...' contradicts itself. Translated literally; staff should confirm the intended rule (perhaps 'if no driver licence or photo card'). Gender-neutral wording."
-    },
-    {
-      "id": "staff_digital_1",
-      "english": "Would you like to use the internet?",
-      "text": "هل ترغب في استخدام الإنترنت؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_digital_2",
-      "english": "Do you need help using the internet?",
-      "text": "هل تحتاج إلى مساعدة في استخدام الإنترنت؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل تحتاجين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_digital_3",
-      "english": "Would you like to use the printer?",
-      "text": "هل ترغب في استخدام الطابعة؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_digital_4",
-      "english": "Do you need help using the printer?",
-      "text": "هل تحتاج إلى مساعدة في استخدام الطابعة؟",
-      "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل تحتاجين. Reviewer: consider recording a feminine variant."
-    },
-    {
-      "id": "staff_digital_5",
-      "english": "How many copies do you need?",
-      "text": "كم عدد النسخ المطلوبة؟",
-      "notes": "Literally 'How many copies are required?', gender-neutral."
-    },
-    {
-      "id": "customer_general_1",
-      "english": "How do I renew my borrowed items?",
-      "text": "كيف أجدّد استعارة المواد التي استعرتها؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_1",
-      "english": "I do not have a library card.",
-      "text": "ليست لديّ بطاقة مكتبة.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_2",
-      "english": "I would like to sign up for a library card.",
-      "text": "أودّ التسجيل للحصول على بطاقة مكتبة.",
-      "notes": ""
-    },
-    {
-      "id": "customer_transactional_3",
-      "english": "How much does it cost to join the library?",
-      "text": "كم تكلفة الاشتراك في المكتبة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_2",
-      "english": "Can you assist me with reserving an item?",
-      "text": "هل من الممكن مساعدتي في حجز مادة من مواد المكتبة؟",
-      "notes": "Impersonal 'is it possible' avoids choosing the staff member's gender."
-    },
-    {
-      "id": "customer_general_3",
-      "english": "How can I pay for my fees?",
-      "text": "كيف يمكنني دفع الرسوم المستحقة عليّ؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_4",
-      "english": "When is this item due back?",
-      "text": "متى يجب إرجاع هذه المادة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_5",
-      "english": "Can I borrow this item?",
-      "text": "هل يمكنني استعارة هذه المادة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_6",
-      "english": "How long can I borrow items from the library?",
-      "text": "ما هي مدة استعارة المواد من المكتبة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_7",
-      "english": "Where can I return these items?",
-      "text": "أين يمكنني إرجاع هذه المواد؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_general_8",
-      "english": "Is there a justice of the peace available today?",
-      "text": "هل يتوفّر اليوم شخص مخوَّل بالتصديق على الوثائق والشهادة على التواقيع؟",
-      "notes": "English term: Justice of the Peace (JP). Translated by meaning. The literal قاضي الصلح is used by some Australian Arabic speakers, but in Lebanon it means a magistrate judge, so it was avoided. Reviewer: check which term local customers expect."
-    },
-    {
-      "id": "customer_layout_1",
-      "english": "Where is the bathroom?",
-      "text": "أين دورة المياه؟",
-      "notes": "Everyday alternative: أين الحمّام؟ (needs the shadda or a voice may misread it)."
-    },
-    {
-      "id": "customer_layout_2",
-      "english": "Where is the Arabic section?",
-      "text": "أين قسم الكتب العربية؟",
-      "notes": "Literally 'the Arabic books section'."
-    },
-    {
-      "id": "customer_layout_3",
-      "english": "Are there any quiet spots to sit?",
-      "text": "هل توجد أماكن هادئة للجلوس؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_4",
-      "english": "Where is the children's section?",
-      "text": "أين قسم الأطفال؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_layout_5",
-      "english": "How do I get to Centrelink?",
-      "text": "كيف أصل إلى سنترلينك؟",
-      "notes": "Centrelink written in Arabic letters (سنترلينك) so right-to-left display does not break. Reviewer: check the voice pronounces it recognisably."
-    },
-    {
-      "id": "customer_layout_6",
-      "english": "How do I get to Council?",
-      "text": "كيف أصل إلى مبنى البلدية؟",
-      "notes": "'Council' (Georges River Council) rendered as البلدية, the usual word for local council. Could add مجلس جورجز ريفر if staff want the name."
-    },
-    {
-      "id": "customer_layout_7",
-      "english": "How do I get to the Seniors Centre?",
-      "text": "كيف أصل إلى مركز كبار السن؟",
-      "notes": "Seniors Centre = council community centre for older people."
-    },
-    {
-      "id": "customer_digital_1",
-      "english": "How can I connect to the wifi?",
-      "text": "كيف يمكنني الاتصال بشبكة الواي فاي؟",
-      "notes": "'wifi' written in Arabic letters (الواي فاي). Formal alternative: الإنترنت اللاسلكي."
-    },
-    {
-      "id": "customer_digital_2",
-      "english": "Are there public computers available with an internet connection?",
-      "text": "هل توجد أجهزة كمبيوتر عامة متصلة بالإنترنت؟",
-      "notes": "كمبيوتر is the everyday word in Levantine; formal MSA is حاسوب."
-    },
-    {
-      "id": "customer_digital_3",
-      "english": "I need help using a computer",
-      "text": "أحتاج إلى مساعدة في استخدام الكمبيوتر.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_4",
-      "english": "I need help using the internet.",
-      "text": "أحتاج إلى مساعدة في استخدام الإنترنت.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_5",
-      "english": "Are there printers available?",
-      "text": "هل توجد طابعات متاحة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_6",
-      "english": "I need help using a printer.",
-      "text": "أحتاج إلى مساعدة في استخدام الطابعة.",
-      "notes": ""
-    },
-    {
-      "id": "customer_digital_7",
-      "english": "Are there scanners available?",
-      "text": "هل توجد أجهزة مسح ضوئي متاحة؟",
-      "notes": "Colloquial alternative: سكانر."
-    },
-    {
-      "id": "customer_digital_8",
-      "english": "I need help using a scanner",
-      "text": "أحتاج إلى مساعدة في استخدام جهاز المسح الضوئي.",
-      "notes": "English source lacks a full stop."
-    },
-    {
-      "id": "customer_digital_9",
-      "english": "How much does printing cost?",
-      "text": "كم تكلفة الطباعة؟",
-      "notes": ""
-    },
-    {
-      "id": "customer_language_1",
-      "english": "Do you have Arabic language magazines?",
-      "text": "هل لديكم مجلات باللغة العربية؟",
-      "notes": "Plural 'you' (addressing the library) is neutral."
-    },
-    {
-      "id": "customer_language_2",
-      "english": "Do you have Arabic language DVDs?",
-      "text": "هل لديكم أقراص دي في دي باللغة العربية؟",
-      "notes": "DVD written in Arabic letters (دي في دي)."
-    },
-    {
-      "id": "customer_language_3",
-      "english": "Is there anyone here who can speak Arabic?",
-      "text": "هل يوجد هنا أحد يتحدث العربية؟",
-      "notes": ""
-    }
-  ],
-  "ui": [
-    {
-      "id": "ui_for_staff",
-      "english": "For Staff",
-      "text": "للموظفين",
-      "notes": ""
-    },
-    {
-      "id": "ui_for_customers",
-      "english": "For Customers",
-      "text": "لروّاد المكتبة",
-      "notes": "Literally 'for library visitors'. Shorter alternative: للعملاء (customers)."
-    },
-    {
-      "id": "ui_click_for_options",
-      "english": "Click for options",
-      "text": "اضغط لعرض الخيارات",
-      "notes": "Masculine imperative, the usual form on Arabic buttons. اضغط (press) is more natural than انقر (click) on a touch screen."
-    },
-    {
-      "id": "ui_map_prompt",
-      "english": "Click on me for a map",
-      "text": "اضغط هنا لعرض الخريطة",
-      "notes": ""
-    },
-    {
-      "id": "ui_language_name",
-      "english": "(the language name written in the language itself)",
-      "text": "العربية",
-      "notes": ""
-    }
-  ]
+ "lang": "ar-SA",
+ "name": "Arabic",
+ "nativeName": "العربية",
+ "phrases": [
+  {
+   "id": "staff_general_1",
+   "english": "Please follow me.",
+   "text": "يُرجى اتّباعي.",
+   "notes": "Impersonal 'please' (يُرجى) keeps it gender-neutral."
+  },
+  {
+   "id": "staff_general_5",
+   "english": "Please wait one moment",
+   "text": "يُرجى الانتظار لحظة واحدة.",
+   "notes": ""
+  },
+  {
+   "id": "staff_general_6",
+   "english": "I understand.",
+   "text": "فهمتُ.",
+   "notes": "Alternative: أنا أفهم."
+  },
+  {
+   "id": "staff_general_7",
+   "english": "Thank you.",
+   "text": "شكرًا جزيلًا.",
+   "notes": "Gender-neutral (avoids شكرًا لكَ/لكِ)."
+  },
+  {
+   "id": "staff_general_8",
+   "english": "You are welcome.",
+   "text": "عفوًا.",
+   "notes": "Alternative: على الرحب والسعة."
+  },
+  {
+   "id": "staff_transactional_1",
+   "english": "Please show me your library card",
+   "text": "يُرجى إبراز بطاقة المكتبة.",
+   "notes": "Possessive 'your' dropped to stay gender-neutral; meaning unchanged in context. English source lacks a full stop."
+  },
+  {
+   "id": "staff_transactional_2",
+   "english": "Would you like to create a library card? It is free of charge.",
+   "text": "هل ترغب في إصدار بطاقة مكتبة؟ البطاقة مجانية.",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_transactional_3",
+   "english": "Would you like to borrow these items?",
+   "text": "هل ترغب في استعارة هذه المواد؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant. 'مواد' = library items."
+  },
+  {
+   "id": "staff_transactional_4",
+   "english": "Would you like to return these items?",
+   "text": "هل ترغب في إرجاع هذه المواد؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_transactional_5",
+   "english": "The due date is listed on the library receipt.",
+   "text": "تاريخ الإرجاع مذكور في إيصال المكتبة.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_6",
+   "english": "There is a fee for late and lost items.",
+   "text": "توجد رسوم على المواد المتأخرة والمفقودة.",
+   "notes": ""
+  },
+  {
+   "id": "staff_transactional_7",
+   "english": "Your library card has expired. May I please see your photo identification so I may confirm your details.",
+   "text": "انتهت صلاحية بطاقة المكتبة. هل يمكنني من فضلك رؤية وثيقة هوية تحمل صورة، لكي أتأكد من البيانات؟",
+   "notes": "Worded without 'your' to stay gender-neutral. English source ends the request with a full stop instead of a question mark; translated as a question."
+  },
+  {
+   "id": "staff_transactional_8",
+   "english": "Please show me ID with your NSW address on it. If you don't have one, please show two other forms of ID.",
+   "text": "يُرجى إبراز وثيقة هوية تحمل عنوانك في ولاية نيو ساوث ويلز. إن لم تكن لديك، يُرجى إبراز وثيقتين أخريين لإثبات الهوية.",
+   "notes": "Reworded 22 Dec 2026 to match the library FAQ: ID with an NSW address, or two other forms of ID."
+  },
+  {
+   "id": "staff_digital_1",
+   "english": "Would you like to use the internet?",
+   "text": "هل ترغب في استخدام الإنترنت؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_digital_2",
+   "english": "Do you need help using the internet?",
+   "text": "هل تحتاج إلى مساعدة في استخدام الإنترنت؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل تحتاجين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_digital_3",
+   "english": "Would you like to use the printer?",
+   "text": "هل ترغب في استخدام الطابعة؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل ترغبين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_digital_4",
+   "english": "Do you need help using the printer?",
+   "text": "هل تحتاج إلى مساعدة في استخدام الطابعة؟",
+   "notes": "Masculine singular 'you' used as the generic polite form (Arabic forces a gender choice). Feminine form: هل تحتاجين. Reviewer: consider recording a feminine variant."
+  },
+  {
+   "id": "staff_digital_5",
+   "english": "How many copies do you need?",
+   "text": "كم عدد النسخ المطلوبة؟",
+   "notes": "Literally 'How many copies are required?', gender-neutral."
+  },
+  {
+   "id": "customer_general_1",
+   "english": "How do I renew my borrowed items?",
+   "text": "كيف أجدّد استعارة المواد التي استعرتها؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_1",
+   "english": "I do not have a library card.",
+   "text": "ليست لديّ بطاقة مكتبة.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_2",
+   "english": "I would like to sign up for a library card.",
+   "text": "أودّ التسجيل للحصول على بطاقة مكتبة.",
+   "notes": ""
+  },
+  {
+   "id": "customer_transactional_3",
+   "english": "How much does it cost to join the library?",
+   "text": "كم تكلفة الاشتراك في المكتبة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_2",
+   "english": "Can you assist me with reserving an item?",
+   "text": "هل من الممكن مساعدتي في حجز مادة من مواد المكتبة؟",
+   "notes": "Impersonal 'is it possible' avoids choosing the staff member's gender."
+  },
+  {
+   "id": "customer_general_3",
+   "english": "How can I pay for my fees?",
+   "text": "كيف يمكنني دفع الرسوم المستحقة عليّ؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_4",
+   "english": "When is this item due back?",
+   "text": "متى يجب إرجاع هذه المادة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_5",
+   "english": "Can I borrow this item?",
+   "text": "هل يمكنني استعارة هذه المادة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_6",
+   "english": "How long can I borrow items from the library?",
+   "text": "ما هي مدة استعارة المواد من المكتبة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_7",
+   "english": "Where can I return these items?",
+   "text": "أين يمكنني إرجاع هذه المواد؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_general_8",
+   "english": "Is there a justice of the peace available today?",
+   "text": "هل يتوفّر اليوم شخص مخوَّل بالتصديق على الوثائق والشهادة على التواقيع؟",
+   "notes": "English term: Justice of the Peace (JP). Translated by meaning. The literal قاضي الصلح is used by some Australian Arabic speakers, but in Lebanon it means a magistrate judge, so it was avoided. Reviewer: check which term local customers expect."
+  },
+  {
+   "id": "customer_layout_1",
+   "english": "Where is the bathroom?",
+   "text": "أين دورة المياه؟",
+   "notes": "Everyday alternative: أين الحمّام؟ (needs the shadda or a voice may misread it)."
+  },
+  {
+   "id": "customer_layout_2",
+   "english": "Where is the Arabic section?",
+   "text": "أين قسم الكتب العربية؟",
+   "notes": "Literally 'the Arabic books section'."
+  },
+  {
+   "id": "customer_layout_3",
+   "english": "Are there any quiet spots to sit?",
+   "text": "هل توجد أماكن هادئة للجلوس؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_4",
+   "english": "Where is the children's section?",
+   "text": "أين قسم الأطفال؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_layout_5",
+   "english": "How do I get to Centrelink?",
+   "text": "كيف أصل إلى سنترلينك؟",
+   "notes": "Centrelink written in Arabic letters (سنترلينك) so right-to-left display does not break. Reviewer: check the voice pronounces it recognisably."
+  },
+  {
+   "id": "customer_layout_6",
+   "english": "How do I get to Council?",
+   "text": "كيف أصل إلى مبنى البلدية؟",
+   "notes": "'Council' (Georges River Council) rendered as البلدية, the usual word for local council. Could add مجلس جورجز ريفر if staff want the name."
+  },
+  {
+   "id": "customer_layout_7",
+   "english": "How do I get to the Seniors Centre?",
+   "text": "كيف أصل إلى مركز كبار السن؟",
+   "notes": "Seniors Centre = council community centre for older people."
+  },
+  {
+   "id": "customer_digital_1",
+   "english": "How can I connect to the wifi?",
+   "text": "كيف يمكنني الاتصال بشبكة الواي فاي؟",
+   "notes": "'wifi' written in Arabic letters (الواي فاي). Formal alternative: الإنترنت اللاسلكي."
+  },
+  {
+   "id": "customer_digital_2",
+   "english": "Are there public computers available with an internet connection?",
+   "text": "هل توجد أجهزة كمبيوتر عامة متصلة بالإنترنت؟",
+   "notes": "كمبيوتر is the everyday word in Levantine; formal MSA is حاسوب."
+  },
+  {
+   "id": "customer_digital_3",
+   "english": "I need help using a computer",
+   "text": "أحتاج إلى مساعدة في استخدام الكمبيوتر.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_4",
+   "english": "I need help using the internet.",
+   "text": "أحتاج إلى مساعدة في استخدام الإنترنت.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_5",
+   "english": "Are there printers available?",
+   "text": "هل توجد طابعات متاحة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_6",
+   "english": "I need help using a printer.",
+   "text": "أحتاج إلى مساعدة في استخدام الطابعة.",
+   "notes": ""
+  },
+  {
+   "id": "customer_digital_7",
+   "english": "Are there scanners available?",
+   "text": "هل توجد أجهزة مسح ضوئي متاحة؟",
+   "notes": "Colloquial alternative: سكانر."
+  },
+  {
+   "id": "customer_digital_8",
+   "english": "I need help using a scanner",
+   "text": "أحتاج إلى مساعدة في استخدام جهاز المسح الضوئي.",
+   "notes": "English source lacks a full stop."
+  },
+  {
+   "id": "customer_digital_9",
+   "english": "How much does printing cost?",
+   "text": "كم تكلفة الطباعة؟",
+   "notes": ""
+  },
+  {
+   "id": "customer_language_1",
+   "english": "Do you have Arabic language magazines?",
+   "text": "هل لديكم مجلات باللغة العربية؟",
+   "notes": "Plural 'you' (addressing the library) is neutral."
+  },
+  {
+   "id": "customer_language_2",
+   "english": "Do you have Arabic language DVDs?",
+   "text": "هل لديكم أقراص دي في دي باللغة العربية؟",
+   "notes": "DVD written in Arabic letters (دي في دي)."
+  },
+  {
+   "id": "customer_language_3",
+   "english": "Is there anyone here who can speak Arabic?",
+   "text": "هل يوجد هنا أحد يتحدث العربية؟",
+   "notes": ""
+  }
+ ],
+ "ui": [
+  {
+   "id": "ui_for_staff",
+   "english": "For Staff",
+   "text": "للموظفين",
+   "notes": ""
+  },
+  {
+   "id": "ui_for_customers",
+   "english": "For Customers",
+   "text": "لروّاد المكتبة",
+   "notes": "Literally 'for library visitors'. Shorter alternative: للعملاء (customers)."
+  },
+  {
+   "id": "ui_click_for_options",
+   "english": "Click for options",
+   "text": "اضغط لعرض الخيارات",
+   "notes": "Masculine imperative, the usual form on Arabic buttons. اضغط (press) is more natural than انقر (click) on a touch screen."
+  },
+  {
+   "id": "ui_map_prompt",
+   "english": "Click on me for a map",
+   "text": "اضغط هنا لعرض الخريطة",
+   "notes": ""
+  },
+  {
+   "id": "ui_language_name",
+   "english": "(the language name written in the language itself)",
+   "text": "العربية",
+   "notes": ""
+  }
+ ]
 }
